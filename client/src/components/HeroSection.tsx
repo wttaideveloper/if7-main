@@ -26,7 +26,7 @@ export default function HeroSection() {
               <Button 
                 variant="outline" 
                 size="default" 
-                className="border-3 border-cyan-400 text-cyan-300 bg-transparent hover:bg-cyan-400 hover:text-blue-800 transition-all duration-300 text-sm px-6 py-3 font-bold rounded-full transform hover:scale-105 shadow-lg"
+                className="border-2 border-cyan-400 text-cyan-300 bg-transparent hover:bg-cyan-400 hover:text-blue-800 transition-all duration-300 text-sm px-6 py-3 font-bold rounded-full transform hover:scale-105 shadow-lg"
               >
                 ✨ Learn How It Works
               </Button>
