@@ -49,12 +49,30 @@ export default function FeaturedPlatform() {
         </div>
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
-          <div className="order-2 lg:order-1 relative">
+          <div className="order-2 lg:order-1 relative group">
             <img 
               src={featuredImage} 
               alt="IBLU App with Elohim the Lion" 
               className="w-full h-auto rounded-2xl shadow-2xl transform hover:rotate-1 transition-transform duration-300" 
             />
+            {/* Lion animation overlay */}
+            <div className="absolute bottom-0 right-0 w-32 h-32 pointer-events-none">
+              <div className="w-full h-full rounded-full bg-yellow-400/20 animate-ping absolute"></div>
+              <div className="w-full h-full rounded-full bg-orange-400/30 animate-bounce delay-300 absolute"></div>
+              <div className="absolute inset-0 flex items-center justify-center">
+                <span className="text-2xl animate-pulse">👑</span>
+              </div>
+            </div>
+            {/* Floating hearts around the lion */}
+            <div className="absolute bottom-10 right-8 animate-bounce delay-500">
+              <span className="text-red-400 text-lg">❤️</span>
+            </div>
+            <div className="absolute bottom-16 right-16 animate-bounce delay-700">
+              <span className="text-yellow-400 text-sm">✨</span>
+            </div>
+            <div className="absolute bottom-20 right-4 animate-bounce delay-1000">
+              <span className="text-blue-400 text-lg">🙏</span>
+            </div>
           </div>
           
           <div className="order-1 lg:order-2 space-y-8">
