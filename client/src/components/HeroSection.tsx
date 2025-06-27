@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import heroImage from "@assets/WhatsApp Image 2025-06-27 at 14.16.58_1751017728645.jpeg";
+import heroImage from "@assets/SLIDER 1 WITHOUT TEXT_1751027578845.jpg";
 
 export default function HeroSection() {
   return (
