@@ -43,27 +43,26 @@ export default function Testimonials() {
           {testimonials.map((testimonial, index) => {
             const IconComponent = testimonial.icon;
             return (
-              <div key={index} className="relative group">
-                <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400 to-white rounded-3xl blur opacity-30 group-hover:opacity-50 transition-opacity duration-300 animate-pulse"></div>
-                <div className="relative bg-white/95 backdrop-blur-sm rounded-3xl p-8 shadow-2xl transform hover:scale-105 transition-all duration-300">
-                  <div className="flex items-start space-x-4">
-                    <div className={`w-16 h-16 bg-gradient-to-br ${testimonial.bgGradient} rounded-full flex items-center justify-center shadow-lg flex-shrink-0`}>
-                      <IconComponent className="w-8 h-8 text-white" />
+              <div key={index} className="group">
+                <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-white/20 hover:shadow-2xl hover:border-white/40 transition-all duration-500 transform hover:-translate-y-1">
+                  <div className="flex items-start space-x-6">
+                    <div className="flex-shrink-0">
+                      <div className={`w-14 h-14 bg-gradient-to-br ${testimonial.bgGradient} rounded-xl flex items-center justify-center shadow-lg`}>
+                        <IconComponent className="w-7 h-7 text-white" />
+                      </div>
                     </div>
                     <div className="flex-1">
                       <div className="flex items-center mb-4">
                         {[...Array(5)].map((_, i) => (
-                          <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
+                          <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400 mr-1" />
                         ))}
                       </div>
-                      <blockquote className="text-lg font-bold text-gray-800 mb-4 leading-relaxed">
+                      <blockquote className="text-lg font-medium text-gray-800 mb-6 leading-relaxed italic">
                         "{testimonial.quote}"
                       </blockquote>
-                      <div className="flex items-center">
-                        <div>
-                          <p className="font-black text-gray-800 text-lg">{testimonial.author}</p>
-                          <p className="text-gray-600 font-semibold">{testimonial.location}</p>
-                        </div>
+                      <div className="border-t border-gray-200 pt-4">
+                        <p className="font-semibold text-gray-900 text-base">{testimonial.author}</p>
+                        <p className="text-gray-600 text-sm font-medium">{testimonial.location}</p>
                       </div>
                     </div>
                   </div>
