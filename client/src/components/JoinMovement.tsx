@@ -81,20 +81,18 @@ export default function JoinMovement() {
           <h3 className="text-2xl font-bold text-white text-center mb-8">
             Communities We Serve
           </h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="flex flex-wrap justify-center items-center gap-8">
             {communities.map((community, index) => {
               const IconComponent = community.icon;
               return (
-                <div key={index} className="relative group">
-                  <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-6 border border-white/20 hover:border-cyan-400/50 transition-all duration-300 transform hover:-translate-y-2">
-                    <div className="text-center">
-                      <div className="text-5xl mb-6">{community.emoji}</div>
-                      <div className="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-2xl flex items-center justify-center shadow-xl">
-                        <IconComponent className="w-10 h-10 text-white" />
-                      </div>
-                      <h4 className="text-2xl font-bold text-white mb-4">{community.title}</h4>
-                      <p className="text-blue-100 font-medium">{community.description}</p>
-                    </div>
+                <div key={index} className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-full px-6 py-4 border border-white/20 hover:border-cyan-400/50 transition-all duration-300">
+                  <div className="text-3xl">{community.emoji}</div>
+                  <div className="w-12 h-12 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center">
+                    <IconComponent className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <h4 className="text-lg font-bold text-white">{community.title}</h4>
+                    <p className="text-blue-100 text-sm">{community.description}</p>
                   </div>
                 </div>
               );
@@ -107,18 +105,18 @@ export default function JoinMovement() {
           <h3 className="text-2xl font-bold text-white text-center mb-8">
             Take Action
           </h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="flex flex-wrap justify-center gap-6">
             {actions.map((action, index) => {
               const IconComponent = action.icon;
               return (
                 <div key={index} className="group cursor-pointer">
-                  <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-6 border border-white/20 hover:border-cyan-400/50 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl">
-                    <div className="flex flex-col items-center text-center space-y-4">
-                      <div className="text-4xl">{action.emoji}</div>
-                      <div className="w-16 h-16 bg-gradient-to-br from-cyan-400 to-purple-500 rounded-2xl flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300">
-                        <IconComponent className="w-8 h-8 text-white" />
-                      </div>
-                      <h4 className="text-xl font-bold text-white">{action.title}</h4>
+                  <div className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-2xl px-8 py-4 border border-white/20 hover:border-cyan-400/50 transition-all duration-300 hover:shadow-xl">
+                    <div className="text-2xl">{action.emoji}</div>
+                    <div className="w-12 h-12 bg-gradient-to-br from-cyan-400 to-purple-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                      <IconComponent className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-bold text-white">{action.title}</h4>
                       <p className="text-blue-100 text-sm">{action.description}</p>
                     </div>
                   </div>
