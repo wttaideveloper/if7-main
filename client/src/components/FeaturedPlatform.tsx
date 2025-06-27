@@ -51,11 +51,15 @@ export default function FeaturedPlatform() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
           <div className="order-2 lg:order-1 relative">
             <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400 to-pink-400 rounded-3xl blur opacity-30 animate-pulse"></div>
-            <div className="relative bg-white rounded-3xl p-8 shadow-2xl transform hover:rotate-1 transition-transform duration-300">
+            <div className="relative bg-gradient-to-br from-cyan-400 via-blue-400 to-purple-500 rounded-3xl p-8 shadow-2xl transform hover:rotate-1 transition-transform duration-300 border-4 border-yellow-300">
+              <div className="absolute top-2 left-2 w-4 h-4 bg-yellow-300 rounded-full"></div>
+              <div className="absolute top-2 right-2 w-4 h-4 bg-pink-300 rounded-full"></div>
+              <div className="absolute bottom-2 left-2 w-4 h-4 bg-green-300 rounded-full"></div>
+              <div className="absolute bottom-2 right-2 w-4 h-4 bg-orange-300 rounded-full"></div>
               <img 
                 src={featuredImage} 
                 alt="IBLU App with Elohim the Lion" 
-                className="w-full h-auto rounded-2xl shadow-lg" 
+                className="w-full h-auto rounded-2xl shadow-lg relative z-10" 
               />
             </div>
           </div>
