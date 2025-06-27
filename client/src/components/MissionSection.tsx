@@ -38,27 +38,27 @@ export default function MissionSection() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-          <div className="bg-light-gray rounded-xl p-8">
-            <h3 className="text-xl font-semibold text-text-primary mb-6">We design tools that:</h3>
-            <ul className="space-y-4">
+        <div className="flex flex-col md:flex-row items-center mb-12 overflow-hidden">
+          <div className="w-full md:w-1/2 relative">
+            <img 
+              src={missionImage} 
+              alt="IFS Mission - Interactive Bible Learning" 
+              className="w-full h-auto object-cover rounded-l-xl shadow-xl transform scale-110 -ml-8" 
+            />
+          </div>
+          <div className="w-full md:w-1/2 bg-light-gray rounded-r-xl p-8 md:p-12 min-h-[400px] flex flex-col justify-center">
+            <h3 className="text-2xl font-bold text-gray-800 mb-8">We design tools that:</h3>
+            <ul className="space-y-6">
               {features.map((feature, index) => {
                 const IconComponent = feature.icon;
                 return (
                   <li key={index} className="flex items-start">
-                    <IconComponent className={`${feature.color} text-xl mr-3 mt-1 w-6 h-6`} />
-                    <span className="text-text-secondary">{feature.text}</span>
+                    <IconComponent className={`${feature.color} text-xl mr-4 mt-1 w-7 h-7`} />
+                    <span className="text-gray-700 text-lg font-medium">{feature.text}</span>
                   </li>
                 );
               })}
             </ul>
-          </div>
-          <div className="flex items-center justify-center">
-            <img 
-              src={missionImage} 
-              alt="IFS Mission - Interactive Bible Learning" 
-              className="rounded-xl shadow-lg w-full h-auto" 
-            />
           </div>
         </div>
         
