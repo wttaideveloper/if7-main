@@ -19,7 +19,7 @@ export default function Testimonials() {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-br from-blue-600 via-cyan-500 to-purple-600 relative overflow-hidden">
+    <section className="py-20 bg-blue-600 relative overflow-hidden">
       {/* Floating decorative elements */}
       <div className="absolute top-16 left-16 w-16 h-16 bg-yellow-300 rounded-full opacity-20 animate-bounce"></div>
       <div className="absolute top-32 right-24 w-12 h-12 bg-white rounded-full opacity-20 animate-pulse"></div>
