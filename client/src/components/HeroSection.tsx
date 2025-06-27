@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import heroImage from "@assets/WhatsApp Image 2025-06-27 at 14.16.58_1751017728645.jpeg";
 
 export default function HeroSection() {
   return (
@@ -27,8 +28,8 @@ export default function HeroSection() {
           </div>
           <div className="flex justify-center lg:justify-end">
             <img 
-              src="https://images.unsplash.com/photo-1609220136736-443140cffec6?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-              alt="Family studying Bible together with technology" 
+              src={heroImage} 
+              alt="IBLU Learning Platform Preview" 
               className="rounded-2xl shadow-2xl w-full max-w-lg h-auto" 
             />
           </div>
