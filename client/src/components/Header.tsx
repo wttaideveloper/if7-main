@@ -37,15 +37,15 @@ export default function Header() {
               <a
                 key={item.name}
                 href={item.href}
-                className="text-white hover:text-blue-300 hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 hover:shadow-sm hover:scale-105 relative group"
+                className="text-white hover:text-yellow-300 hover:bg-purple-500 hover:bg-opacity-30 px-4 py-2 rounded-full text-sm font-bold transition-all duration-300 hover:shadow-lg hover:scale-105 relative group"
               >
                 {item.name}
-                <span className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-blue-300 transition-all duration-300 group-hover:w-3/4"></span>
+                <span className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-yellow-300 transition-all duration-300 group-hover:w-3/4"></span>
               </a>
             ))}
-            <Button className="bg-gradient-to-r from-primary to-blue-600 text-white hover:from-blue-700 hover:to-blue-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 rounded-full px-6 py-2">
+            <Button className="bg-gradient-to-r from-green-400 to-blue-500 text-white hover:from-green-500 hover:to-blue-600 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 rounded-full px-6 py-2 font-bold">
               <Smartphone className="w-4 h-4 mr-2" />
-              Get the App
+              📱 Get the App
             </Button>
           </div>
           
