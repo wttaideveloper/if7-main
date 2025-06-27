@@ -4,14 +4,14 @@ import heroImage from "@assets/WhatsApp Image 2025-06-27 at 14.16.58_17510177286
 export default function HeroSection() {
   return (
     <section 
-      className="pt-24 pb-16 bg-cover bg-center bg-no-repeat relative"
+      className="pt-0 pb-16 bg-cover bg-center bg-no-repeat relative min-h-screen"
       style={{
         backgroundImage: `url(${heroImage})`
       }}
     >
       <div className="absolute inset-0 bg-black bg-opacity-50"></div>
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center min-h-[500px]">
+        <div className="flex items-center min-h-screen pt-24">
           <div className="text-left max-w-lg" style={{width: '35%'}}>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-tight mb-4">
               Faith Meets Innovation. <span className="text-blue-300">Learning the Bible</span> Will Never Be the Same.
