@@ -51,7 +51,7 @@ export default function JoinMovement() {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-br from-purple-800 via-indigo-700 to-blue-800 relative overflow-hidden">
+    <section className="py-12 bg-gradient-to-br from-purple-800 via-indigo-700 to-blue-800 relative overflow-hidden">
       {/* Geometric background patterns */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-cyan-400 transform rotate-45 rounded-lg"></div>
@@ -66,19 +66,19 @@ export default function JoinMovement() {
       <div className="absolute bottom-16 right-16 w-3 h-3 bg-indigo-300 rounded-full animate-pulse" style={{animationDelay: '0.5s'}}></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-6xl font-black text-white mb-6 tracking-tight">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-black text-white mb-4 tracking-tight">
             JOIN THE MOVEMENT
           </h2>
-          <div className="w-24 h-1 bg-cyan-400 mx-auto mb-6 rounded-full"></div>
-          <p className="text-xl text-blue-100 font-semibold max-w-2xl mx-auto">
+          <div className="w-24 h-1 bg-cyan-400 mx-auto mb-4 rounded-full"></div>
+          <p className="text-lg text-blue-100 font-semibold max-w-2xl mx-auto">
             Transform faith education across communities worldwide
           </p>
         </div>
 
         {/* Communities Section */}
-        <div className="mb-16">
-          <h3 className="text-3xl font-bold text-white text-center mb-12">
+        <div className="mb-12">
+          <h3 className="text-2xl font-bold text-white text-center mb-8">
             Communities We Serve
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -86,7 +86,7 @@ export default function JoinMovement() {
               const IconComponent = community.icon;
               return (
                 <div key={index} className="relative group">
-                  <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:border-cyan-400/50 transition-all duration-300 transform hover:-translate-y-2">
+                  <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-6 border border-white/20 hover:border-cyan-400/50 transition-all duration-300 transform hover:-translate-y-2">
                     <div className="text-center">
                       <div className="text-5xl mb-6">{community.emoji}</div>
                       <div className="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-2xl flex items-center justify-center shadow-xl">
@@ -103,8 +103,8 @@ export default function JoinMovement() {
         </div>
 
         {/* Actions Section */}
-        <div className="mb-12">
-          <h3 className="text-3xl font-bold text-white text-center mb-12">
+        <div className="mb-8">
+          <h3 className="text-2xl font-bold text-white text-center mb-8">
             Take Action
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -112,7 +112,7 @@ export default function JoinMovement() {
               const IconComponent = action.icon;
               return (
                 <div key={index} className="group cursor-pointer">
-                  <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:border-cyan-400/50 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl">
+                  <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-6 border border-white/20 hover:border-cyan-400/50 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl">
                     <div className="flex flex-col items-center text-center space-y-4">
                       <div className="text-4xl">{action.emoji}</div>
                       <div className="w-16 h-16 bg-gradient-to-br from-cyan-400 to-purple-500 rounded-2xl flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300">
