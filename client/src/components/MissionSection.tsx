@@ -1,6 +1,6 @@
 import { Play, Settings, Gamepad2, Users } from "lucide-react";
 
-import missionImage from "@assets/WhatsApp Image 2025-06-27 at 13.49.06_1751018967346.jpeg";
+import missionImage from "@assets/3RD SEC IMG_1751025762127.png";
 
 export default function MissionSection() {
   const features = [
