@@ -38,15 +38,15 @@ export default function MissionSection() {
           </p>
         </div>
         
-        <div className="flex flex-col md:flex-row items-center mb-12 overflow-hidden rounded-2xl shadow-2xl">
-          <div className="w-full md:w-1/2 relative flex items-center justify-center p-6 bg-white rounded-l-2xl">
+        <div className="flex flex-col md:flex-row items-stretch mb-12 rounded-2xl shadow-2xl overflow-hidden">
+          <div className="w-full md:w-1/2 p-8 bg-white flex items-center justify-center">
             <img 
               src={missionImage} 
               alt="IFS Mission - Interactive Bible Learning" 
-              className="w-4/5 h-auto object-contain rounded-xl shadow-lg" 
+              className="w-4/5 h-auto object-contain" 
             />
           </div>
-          <div className="w-full md:w-1/2 bg-gradient-to-br from-white to-blue-50 rounded-r-2xl p-8 md:p-12 min-h-[400px] flex flex-col justify-center border-l-4 border-purple-400">
+          <div className="w-full md:w-1/2 bg-gradient-to-br from-white to-blue-50 p-8 md:p-12 flex flex-col justify-center">
             <h3 className="text-2xl font-bold text-gray-800 mb-8">🎯 We design tools that:</h3>
             <ul className="space-y-6">
               {features.map((feature, index) => {
