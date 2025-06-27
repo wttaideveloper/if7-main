@@ -1,0 +1,105 @@
+# IFS7 White - Interactive Faith Solutions
+
+## Overview
+
+IFS7 White is a React-based web application for Interactive Faith Solutions (IFS), a faith-inspired educational technology company. The application serves as a landing page showcasing their flagship platform IBLU (Interactive Bible Learning University) and promotes their mission of transforming how individuals and families engage with Scripture through innovative technology.
+
+## System Architecture
+
+### Frontend Architecture
+- **Framework**: React 18 with TypeScript
+- **Build Tool**: Vite for fast development and optimized builds
+- **Styling**: Tailwind CSS with custom design system
+- **UI Components**: Shadcn/ui component library with Radix UI primitives
+- **Routing**: Wouter for lightweight client-side routing
+- **State Management**: TanStack React Query for server state management
+
+### Backend Architecture
+- **Runtime**: Node.js with Express.js server
+- **Language**: TypeScript with ES modules
+- **Development**: tsx for TypeScript execution in development
+- **Production Build**: esbuild for server bundling
+
+### Database Layer
+- **ORM**: Drizzle ORM with PostgreSQL dialect
+- **Schema**: Centralized schema definition in `shared/schema.ts`
+- **Migrations**: Drizzle Kit for database migrations
+- **Database Provider**: Neon Database (serverless PostgreSQL)
+- **Development Storage**: In-memory storage implementation for development
+
+## Key Components
+
+### Frontend Components
+- **Header**: Fixed navigation with mobile-responsive menu
+- **HeroSection**: Main landing section with call-to-action buttons
+- **MissionSection**: Company mission and feature highlights
+- **FeaturedPlatform**: IBLU platform showcase with feature grid
+- **CommunitySection**: Community engagement section
+- **Footer**: Site footer with links and social media
+
+### Backend Components
+- **Storage Interface**: Abstracted storage layer with in-memory implementation
+- **Routes**: Express route registration system (currently empty, ready for API endpoints)
+- **Vite Integration**: Development server with HMR and production static file serving
+
+### Shared Resources
+- **Schema**: User model with Zod validation
+- **Type Definitions**: Shared TypeScript types between client and server
+
+## Data Flow
+
+### Current Implementation
+1. **Static Content**: All content is currently hardcoded in React components
+2. **Asset Loading**: Images loaded from Unsplash URLs
+3. **Development**: Vite dev server serves React app with Express backend
+4. **Production**: Built React app served as static files by Express
+
+### Database Schema
+- **Users Table**: Basic user model with id, username, and password fields
+- **Validation**: Zod schemas for type-safe data validation
+- **Storage Interface**: CRUD operations abstracted for easy database switching
+
+## External Dependencies
+
+### Core Dependencies
+- **React Ecosystem**: React, React DOM, React Query
+- **UI Framework**: Radix UI primitives, Tailwind CSS, Shadcn/ui
+- **Database**: Drizzle ORM, Neon Database driver
+- **Development**: Vite, TypeScript, tsx, esbuild
+- **Styling**: PostCSS, Autoprefixer, class-variance-authority, clsx
+
+### Asset Management
+- **Fonts**: Google Fonts (Inter)
+- **Images**: Unsplash stock photography
+- **Icons**: Lucide React icon library
+
+## Deployment Strategy
+
+### Development Environment
+- **Platform**: Replit with Node.js 20, PostgreSQL 16
+- **Hot Reload**: Vite HMR with tsx for server restart
+- **Port Configuration**: Development server on port 5000
+
+### Production Build
+- **Frontend**: Vite builds React app to `dist/public`
+- **Backend**: esbuild bundles server to `dist/index.js`
+- **Deployment**: Autoscale deployment target on Replit
+- **Static Files**: Express serves built React app in production
+
+### Database Management
+- **Migrations**: Drizzle Kit push command for schema updates
+- **Environment**: DATABASE_URL environment variable required
+- **Development**: In-memory storage fallback for development
+
+## Changelog
+
+```
+Changelog:
+- June 27, 2025. Initial setup
+```
+
+## User Preferences
+
+```
+Preferred communication style: Simple, everyday language.
+```
