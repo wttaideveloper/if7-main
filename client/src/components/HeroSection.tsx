@@ -12,7 +12,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-black bg-opacity-50"></div>
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center min-h-[500px]">
-          <div className="text-left max-w-2xl w-1/2">
+          <div className="text-left max-w-lg" style={{width: '35%'}}>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-tight mb-4">
               Faith Meets Innovation. <span className="text-blue-300">Learning the Bible</span> Will Never Be the Same.
             </h1>
