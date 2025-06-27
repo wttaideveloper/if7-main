@@ -43,9 +43,9 @@ export default function MissionSection() {
             <img 
               src={missionImage} 
               alt="IFS Mission - Interactive Bible Learning" 
-              className="w-full h-full object-cover object-center rounded-l-xl shadow-xl transform scale-125 -ml-8" 
+              className="w-full h-full object-cover object-left rounded-l-xl shadow-xl transform scale-125 -ml-8" 
               style={{
-                clipPath: 'inset(10% 0% 10% 10%)'
+                clipPath: 'inset(10% 25% 10% 10%)'
               }}
             />
           </div>
