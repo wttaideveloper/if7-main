@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Smartphone } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import ifsLogo from "@assets/lo1_1751018337327.png";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -22,10 +23,11 @@ export default function Header() {
           {/* Logo */}
           <div className="flex-shrink-0">
             <div className="flex items-center">
-              <svg className="w-8 h-8 text-primary mr-2" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 2c-1.1 0-2 .9-2 2 0 .74.4 1.39 1 1.73V7h2V5.73c.6-.34 1-.99 1-1.73 0-1.1-.9-2-2-2zm-5.5 4c-.83 0-1.5.67-1.5 1.5S5.67 9 6.5 9 8 8.33 8 7.5 7.33 6 6.5 6zm11 0c-.83 0-1.5.67-1.5 1.5S16.67 9 17.5 9 19 8.33 19 7.5 18.33 6 17.5 6zM12 9c-3.31 0-6 2.69-6 6v7h12v-7c0-3.31-2.69-6-6-6z"/>
-              </svg>
-              <span className="font-bold text-xl text-text-primary">IFS7</span>
+              <img 
+                src={ifsLogo} 
+                alt="Interactive Faith Solutions" 
+                className="h-12 w-auto"
+              />
             </div>
           </div>
           
