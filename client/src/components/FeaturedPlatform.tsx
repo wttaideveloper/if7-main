@@ -1,60 +1,85 @@
 import { Button } from "@/components/ui/button";
-import { GraduationCap, Heart, TrendingUp, Globe, ArrowRight } from "lucide-react";
+import { GraduationCap, Heart, TrendingUp, Globe, ArrowRight, Smartphone, Headphones, Book, Users } from "lucide-react";
+import featuredImage from "@assets/2ND SEC IMG_1751026002265.png";
 
 export default function FeaturedPlatform() {
   const features = [
     {
-      icon: GraduationCap,
-      title: "Learn from animated Bible guides",
-      bgColor: "bg-primary"
+      icon: Smartphone,
+      title: "📱 Mobile Bible App",
+      description: "Access lessons anywhere, anytime!",
+      bgGradient: "from-blue-400 to-cyan-400"
     },
     {
-      icon: Heart,
-      title: "Walk with Elohim the Lion, your spiritual companion",
-      bgColor: "bg-secondary"
+      icon: Headphones,
+      title: "🎧 Audio Devotionals",
+      description: "Listen & learn with Elohim",
+      bgGradient: "from-purple-400 to-pink-400"
     },
     {
-      icon: TrendingUp,
-      title: "Track growth through spiritual achievements",
-      bgColor: "bg-accent"
+      icon: Book,
+      title: "📖 Weekly Themes",
+      description: "Dive deep into Scripture topics",
+      bgGradient: "from-yellow-400 to-orange-400"
     },
     {
-      icon: Globe,
-      title: "Join a global learning community",
-      bgColor: "bg-primary"
+      icon: Users,
+      title: "👥 Community Connection",
+      description: "Share & grow together",
+      bgGradient: "from-green-400 to-teal-400"
     }
   ];
 
   return (
-    <section className="py-16 bg-light-gray">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-text-primary mb-6">
-            FEATURED PLATFORM: <span className="text-primary">IBLU</span>
+    <section className="py-20 bg-gradient-to-br from-purple-600 via-blue-600 to-cyan-500 relative overflow-hidden">
+      {/* Funky background elements */}
+      <div className="absolute top-10 left-10 w-20 h-20 bg-yellow-300 rounded-full opacity-20 animate-bounce"></div>
+      <div className="absolute top-32 right-20 w-16 h-16 bg-pink-300 rounded-full opacity-20 animate-pulse"></div>
+      <div className="absolute bottom-20 left-20 w-24 h-24 bg-green-300 rounded-full opacity-20 animate-bounce" style={{animationDelay: '1s'}}></div>
+      <div className="absolute bottom-32 right-10 w-12 h-12 bg-orange-300 rounded-full opacity-20 animate-pulse" style={{animationDelay: '0.5s'}}></div>
+      
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-6xl font-black text-white mb-6 transform hover:scale-105 transition-transform duration-300">
+            🚀 MEET <span className="text-yellow-300 text-shadow-lg">IBLU</span> 🚀
           </h2>
-          <p className="text-lg text-text-secondary max-w-3xl mx-auto leading-relaxed">
-            Interactive Bible Learning University (IBLU) is our flagship cross-platform experience.
+          <p className="text-xl md:text-2xl text-cyan-100 max-w-4xl mx-auto leading-relaxed font-bold">
+            Your Interactive Bible Learning Universe is here! Join millions of young believers on an epic spiritual adventure! 🌟
           </p>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-12">
-          <div className="order-2 lg:order-1">
-            <img 
-              src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-              alt="Spiritual lion companion Elohim" 
-              className="rounded-2xl shadow-2xl w-full h-auto" 
-            />
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
+          <div className="order-2 lg:order-1 relative">
+            <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400 to-pink-400 rounded-3xl blur opacity-30 animate-pulse"></div>
+            <div className="relative bg-white rounded-3xl p-8 shadow-2xl transform hover:rotate-1 transition-transform duration-300">
+              <img 
+                src={featuredImage} 
+                alt="IBLU App with Elohim the Lion" 
+                className="w-full h-auto rounded-2xl shadow-lg" 
+              />
+            </div>
           </div>
-          <div className="order-1 lg:order-2">
+          
+          <div className="order-1 lg:order-2 space-y-8">
+            <div className="text-center lg:text-left mb-8">
+              <h3 className="text-3xl md:text-4xl font-black text-white mb-4">
+                🦁 Meet Elohim, Your Spiritual Guide! 🦁
+              </h3>
+              <p className="text-lg text-cyan-100 font-semibold">
+                Learn with our friendly lion companion through interactive lessons, devotionals, and community activities!
+              </p>
+            </div>
+            
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {features.map((feature, index) => {
                 const IconComponent = feature.icon;
                 return (
-                  <div key={index} className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-200">
-                    <div className={`w-12 h-12 ${feature.bgColor} rounded-lg flex items-center justify-center mb-4`}>
-                      <IconComponent className="text-white text-xl w-6 h-6" />
+                  <div key={index} className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 hover:-rotate-1 border border-white/20">
+                    <div className={`w-16 h-16 bg-gradient-to-br ${feature.bgGradient} rounded-2xl flex items-center justify-center mb-4 shadow-lg`}>
+                      <IconComponent className="text-white w-8 h-8" />
                     </div>
-                    <h3 className="font-semibold text-text-primary mb-2">{feature.title}</h3>
+                    <h4 className="font-black text-gray-800 text-lg mb-2">{feature.title}</h4>
+                    <p className="text-gray-600 font-semibold text-sm">{feature.description}</p>
                   </div>
                 );
               })}
@@ -63,10 +88,16 @@ export default function FeaturedPlatform() {
         </div>
         
         <div className="text-center">
-          <Button className="bg-secondary text-white hover:bg-yellow-600 transition-colors duration-200 shadow-lg text-lg px-8 py-4">
-            Explore the IBLU Experience
-            <ArrowRight className="w-5 h-5 ml-2" />
-          </Button>
+          <div className="inline-block relative">
+            <div className="absolute -inset-2 bg-gradient-to-r from-yellow-400 to-pink-400 rounded-full blur opacity-70 animate-pulse"></div>
+            <Button className="relative bg-gradient-to-r from-yellow-400 to-orange-500 hover:from-yellow-500 hover:to-orange-600 text-black font-black text-xl px-12 py-6 rounded-full shadow-2xl transform hover:scale-110 transition-all duration-300 border-4 border-white">
+              🎮 START YOUR ADVENTURE NOW! 🎮
+              <ArrowRight className="w-6 h-6 ml-3" />
+            </Button>
+          </div>
+          <p className="text-cyan-100 mt-4 text-lg font-bold">
+            Join over 1 million young believers worldwide! 🌍
+          </p>
         </div>
       </div>
     </section>
