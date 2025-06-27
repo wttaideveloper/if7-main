@@ -9,7 +9,9 @@ export default function HeroSection() {
         backgroundImage: `url(${heroImage})`
       }}
     >
-
+      {/* Left side gradient overlay for uniform background */}
+      <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent"></div>
+      
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center min-h-screen pt-24">
           <div className="text-left max-w-lg" style={{width: '35%'}}>
