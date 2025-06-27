@@ -39,11 +39,14 @@ export default function MissionSection() {
         </div>
         
         <div className="flex flex-col md:flex-row items-center mb-12 overflow-hidden">
-          <div className="w-full md:w-1/2 relative">
+          <div className="w-full md:w-1/2 relative overflow-hidden">
             <img 
               src={missionImage} 
               alt="IFS Mission - Interactive Bible Learning" 
-              className="w-full h-auto object-cover rounded-l-xl shadow-xl transform scale-110 -ml-8" 
+              className="w-full h-full object-cover object-center rounded-l-xl shadow-xl transform scale-125 -ml-8" 
+              style={{
+                clipPath: 'inset(10% 0% 10% 10%)'
+              }}
             />
           </div>
           <div className="w-full md:w-1/2 bg-light-gray rounded-r-xl p-8 md:p-12 min-h-[400px] flex flex-col justify-center">
