@@ -13,10 +13,10 @@ export default function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center min-h-screen pt-24">
           <div className="text-left max-w-lg" style={{width: '35%'}}>
-            <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-tight mb-4">
+            <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-tight mb-4" style={{textShadow: 'none'}}>
               Faith Meets Innovation. <span className="text-cyan-300">Learning the Bible</span> Will Never Be the Same.
             </h1>
-            <p className="text-base md:text-lg text-gray-200 mb-6 leading-relaxed">
+            <p className="text-base md:text-lg text-gray-200 mb-6 leading-relaxed" style={{textShadow: 'none'}}>
               IBLU is a revolutionary digital Bible learning platform powered by animation, adaptive technology, and Christ-centered teaching—for every age and stage.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
