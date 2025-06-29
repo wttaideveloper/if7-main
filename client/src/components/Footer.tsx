@@ -69,7 +69,7 @@ export default function Footer() {
         
         <div className="border-t border-gray-700 pt-8 text-center">
           <p className="text-gray-400 text-sm">
-            ⚫ <strong>IFS © 2025</strong> | All rights reserved | Built with faith and innovation
+            <strong>IFS © 2025</strong> | All rights reserved | Built with faith and innovation
           </p>
         </div>
       </div>
