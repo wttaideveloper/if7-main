@@ -1,4 +1,4 @@
-import { Play, Settings, Gamepad2, Users, Star, Heart, BookOpen, Zap, Sparkles, Wrench } from "lucide-react";
+import { Play, Settings, Gamepad2, Users, Star, Heart, BookOpen, Zap, Sparkles } from "lucide-react";
 
 import missionImage from "@assets/3RD SEC IMG_1751025762127.png";
 
@@ -50,7 +50,7 @@ export default function MissionSection() {
           </div>
           <div className="w-full md:w-1/2 bg-gradient-to-br from-white to-blue-50 p-8 md:p-12 flex flex-col justify-center">
             <h3 className="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-2">
-              <Wrench className="text-blue-500 w-6 h-6" />
+              <Heart className="text-blue-500 w-6 h-6 fill-current" />
               We design tools that:
             </h3>
             <ul className="space-y-6">
