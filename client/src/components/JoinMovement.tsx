@@ -51,7 +51,7 @@ export default function JoinMovement() {
   ];
 
   return (
-    <section className="py-12 bg-gradient-to-br from-blue-100 via-cyan-50 to-blue-200 relative overflow-hidden">
+    <section className="py-12 bg-gradient-to-br from-cyan-400 via-blue-500 to-indigo-600 relative overflow-hidden">
       {/* Geometric background patterns */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-cyan-400 transform rotate-45 rounded-lg"></div>
@@ -67,31 +67,31 @@ export default function JoinMovement() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-black text-blue-900 mb-4 tracking-tight">
+          <h2 className="text-3xl md:text-4xl font-black text-white mb-4 tracking-tight">
             JOIN THE MOVEMENT
           </h2>
-          <div className="w-24 h-1 bg-cyan-500 mx-auto mb-4 rounded-full"></div>
-          <p className="text-lg text-blue-700 font-semibold max-w-2xl mx-auto">
+          <div className="w-24 h-1 bg-cyan-200 mx-auto mb-4 rounded-full"></div>
+          <p className="text-lg text-blue-100 font-semibold max-w-2xl mx-auto">
             Transform faith education across communities worldwide
           </p>
         </div>
 
         {/* Communities Section */}
         <div className="mb-12">
-          <h3 className="text-2xl font-bold text-blue-800 text-center mb-8">
+          <h3 className="text-2xl font-bold text-white text-center mb-8">
             Communities We Serve
           </h3>
           <div className="flex flex-wrap justify-center items-center gap-8">
             {communities.map((community, index) => {
               const IconComponent = community.icon;
               return (
-                <div key={index} className="flex items-center space-x-4 bg-white/70 backdrop-blur-sm rounded-full px-6 py-4 border border-blue-200 hover:border-cyan-500 transition-all duration-300 shadow-lg">
-                  <div className="w-12 h-12 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-full flex items-center justify-center">
+                <div key={index} className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-full px-6 py-4 border border-white/20 hover:border-cyan-300 transition-all duration-300">
+                  <div className="w-12 h-12 bg-gradient-to-br from-cyan-300 to-blue-400 rounded-full flex items-center justify-center">
                     <IconComponent className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <h4 className="text-lg font-bold text-blue-900">{community.title}</h4>
-                    <p className="text-blue-700 text-sm">{community.description}</p>
+                    <h4 className="text-lg font-bold text-white">{community.title}</h4>
+                    <p className="text-blue-100 text-sm">{community.description}</p>
                   </div>
                 </div>
               );
@@ -101,7 +101,7 @@ export default function JoinMovement() {
 
         {/* Actions Section */}
         <div className="mb-8">
-          <h3 className="text-2xl font-bold text-blue-800 text-center mb-8">
+          <h3 className="text-2xl font-bold text-white text-center mb-8">
             Take Action
           </h3>
           <div className="flex flex-wrap justify-center gap-6">
@@ -109,13 +109,13 @@ export default function JoinMovement() {
               const IconComponent = action.icon;
               return (
                 <div key={index} className="group cursor-pointer">
-                  <div className="flex items-center space-x-4 bg-white/70 backdrop-blur-sm rounded-2xl px-8 py-4 border border-blue-200 hover:border-cyan-500 transition-all duration-300 hover:shadow-xl">
-                    <div className="w-12 h-12 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                  <div className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-2xl px-8 py-4 border border-white/20 hover:border-cyan-300 transition-all duration-300 hover:shadow-xl">
+                    <div className="w-12 h-12 bg-gradient-to-br from-cyan-300 to-blue-400 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                       <IconComponent className="w-6 h-6 text-white" />
                     </div>
                     <div>
-                      <h4 className="text-lg font-bold text-blue-900">{action.title}</h4>
-                      <p className="text-blue-700 text-sm">{action.description}</p>
+                      <h4 className="text-lg font-bold text-white">{action.title}</h4>
+                      <p className="text-blue-100 text-sm">{action.description}</p>
                     </div>
                   </div>
                 </div>
@@ -125,8 +125,8 @@ export default function JoinMovement() {
         </div>
 
         <div className="text-center">
-          <div className="bg-white/70 backdrop-blur-sm rounded-2xl px-8 py-6 border border-cyan-500/50 max-w-2xl mx-auto shadow-lg">
-            <p className="text-blue-900 font-semibold text-lg">
+          <div className="bg-white/10 backdrop-blur-sm rounded-2xl px-8 py-6 border border-cyan-300/50 max-w-2xl mx-auto">
+            <p className="text-white font-semibold text-lg">
               Together, we're transforming faith education worldwide
             </p>
           </div>
