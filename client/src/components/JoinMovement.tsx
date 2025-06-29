@@ -125,8 +125,8 @@ export default function JoinMovement() {
         </div>
 
         <div className="text-center">
-          <div className="bg-white/10 backdrop-blur-sm rounded-2xl px-8 py-6 border border-cyan-400/30 max-w-2xl mx-auto">
-            <p className="text-white font-semibold text-lg">
+          <div className="bg-white/70 backdrop-blur-sm rounded-2xl px-8 py-6 border border-cyan-500/50 max-w-2xl mx-auto shadow-lg">
+            <p className="text-blue-900 font-semibold text-lg">
               Together, we're transforming faith education worldwide
             </p>
           </div>
