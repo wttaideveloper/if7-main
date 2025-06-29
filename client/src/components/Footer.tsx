@@ -1,10 +1,12 @@
 import { Facebook, Twitter, Youtube, Instagram, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoImage from "@assets/lo1_1751018337327.png";
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-br from-blue-900 via-purple-900 to-cyan-900 text-white py-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <footer className="bg-gradient-to-r from-black/80 via-blue-900/50 to-purple-900/50 text-white py-16 relative">
+      <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-blue-800/40 to-purple-800/40"></div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Newsletter Signup */}
         <div className="text-center mb-12">
           <h3 className="text-2xl font-black text-white mb-4">
@@ -26,7 +28,14 @@ export default function Footer() {
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           <div>
-            <h3 className="text-xl font-black mb-4 text-cyan-300">Interactive Faith Solutions</h3>
+            <div className="flex items-center gap-3 mb-4">
+              <img 
+                src={logoImage} 
+                alt="IFS Logo" 
+                className="w-12 h-12 object-contain"
+              />
+              <h3 className="text-xl font-black text-cyan-300">Interactive Faith Solutions</h3>
+            </div>
             <p className="text-gray-300 text-sm mb-4">
               Transforming Bible learning through innovation, animation, and AI.
             </p>
