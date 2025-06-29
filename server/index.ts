@@ -63,6 +63,8 @@ app.use((req, res, next) => {
   server.listen(port, "0.0.0.0", () => {
     log(`serving on port ${port}`);
     console.log(`Server running at http://0.0.0.0:${port}`);
+    console.log(`Local URL: http://localhost:${port}`);
     console.log(`Preview URL: https://${process.env.REPLIT_DOMAINS || 'localhost:5000'}`);
+    console.log(`Direct access: Try opening the preview pane in Replit`);
   });
 })();
