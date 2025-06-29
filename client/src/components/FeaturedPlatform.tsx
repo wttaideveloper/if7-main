@@ -102,9 +102,6 @@ export default function FeaturedPlatform() {
                   className="w-full h-full object-contain animate-bounce"
                   style={{animationDelay: '0.5s'}}
                 />
-                {/* Enhanced glowing effect for jumping out effect */}
-                <div className="absolute inset-0 w-full h-full rounded-full bg-yellow-400/15 animate-ping"></div>
-                <div className="absolute inset-0 w-full h-full rounded-full bg-orange-400/10 animate-pulse"></div>
               </div>
             </div>
           </div>
