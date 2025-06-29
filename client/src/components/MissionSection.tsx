@@ -51,12 +51,14 @@ export default function MissionSection() {
             />
             
             {/* Animated characters in circular motion */}
-            <div className="absolute inset-0 pointer-events-none">
+            <div className="absolute inset-0 pointer-events-none overflow-hidden">
               {/* Boy 1 with VR - Top */}
-              <div className="absolute w-24 h-24 animate-spin" style={{ 
-                top: '10%', 
-                left: '50%', 
-                transformOrigin: '0 180px',
+              <div className="absolute" style={{ 
+                width: '350px',
+                height: '350px',
+                top: '-100px', 
+                left: 'calc(50% - 175px)', 
+                transformOrigin: '175px 300px',
                 animation: 'spin 8s linear infinite'
               }}>
                 <img 
@@ -67,10 +69,12 @@ export default function MissionSection() {
               </div>
               
               {/* Boy 2 with laptop - Right */}
-              <div className="absolute w-24 h-24" style={{ 
-                top: '50%', 
-                right: '10%', 
-                transformOrigin: '-180px 0',
+              <div className="absolute" style={{ 
+                width: '350px',
+                height: '350px',
+                top: 'calc(50% - 175px)', 
+                right: '-100px', 
+                transformOrigin: '-125px 175px',
                 animation: 'spin 8s linear infinite 2s'
               }}>
                 <img 
@@ -81,10 +85,12 @@ export default function MissionSection() {
               </div>
               
               {/* Girl with headphones - Bottom */}
-              <div className="absolute w-24 h-24" style={{ 
-                bottom: '10%', 
-                left: '50%', 
-                transformOrigin: '0 -180px',
+              <div className="absolute" style={{ 
+                width: '350px',
+                height: '350px',
+                bottom: '-100px', 
+                left: 'calc(50% - 175px)', 
+                transformOrigin: '175px -125px',
                 animation: 'spin 8s linear infinite 4s'
               }}>
                 <img 
@@ -95,10 +101,12 @@ export default function MissionSection() {
               </div>
               
               {/* Lion Elohim - Left */}
-              <div className="absolute w-24 h-24" style={{ 
-                top: '50%', 
-                left: '10%', 
-                transformOrigin: '180px 0',
+              <div className="absolute" style={{ 
+                width: '350px',
+                height: '350px',
+                top: 'calc(50% - 175px)', 
+                left: '-100px', 
+                transformOrigin: '300px 175px',
                 animation: 'spin 8s linear infinite 6s'
               }}>
                 <img 
