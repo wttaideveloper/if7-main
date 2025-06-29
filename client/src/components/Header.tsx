@@ -26,7 +26,7 @@ export default function Header() {
               <img 
                 src={ifsLogo} 
                 alt="Interactive Faith Solutions" 
-                className="h-14 w-auto drop-shadow-sm"
+                className="h-20 w-auto drop-shadow-sm"
               />
             </div>
           </div>
