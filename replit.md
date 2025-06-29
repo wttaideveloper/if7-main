@@ -104,6 +104,12 @@ Changelog:
   * Girl with headphones: sway animation
   * Lion Elohim: dynamic jump with scale (LION 1_1751181047999.png)
   * Custom CSS keyframes for all animations
+- June 29, 2025. Content updates and products section:
+  * Changed "MEET IBLU" to "FEATURED PLATFORM: IBLU"
+  * Updated platform description to professional messaging
+  * Replaced feature points with spiritual learning focus
+  * Added ELOHIM merchandise section with 6 products
+  * Integrated shopping cart functionality with pricing
 ```
 
 ## User Preferences

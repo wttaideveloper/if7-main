@@ -28,7 +28,7 @@ export default function ProductsSection() {
       name: "ELOHIM Fridge Magnets",
       price: 12.99,
       originalPrice: 15.99,
-      image: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=400&fit=crop",
+      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop",
       rating: 4.7,
       reviews: 203,
       description: "Set of 6 colorful Elohim character magnets"
