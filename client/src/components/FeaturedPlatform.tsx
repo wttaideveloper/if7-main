@@ -134,9 +134,10 @@ export default function FeaturedPlatform() {
         <div className="text-center">
           <div className="inline-block relative">
             <div className="absolute -inset-2 bg-gradient-to-r from-yellow-400 to-pink-400 rounded-full blur opacity-70 animate-pulse"></div>
-            <Button className="relative bg-gradient-to-r from-yellow-400 to-orange-500 hover:from-yellow-500 hover:to-orange-600 text-black font-black text-lg sm:text-xl px-8 sm:px-12 py-4 sm:py-6 rounded-full shadow-2xl transform hover:scale-110 transition-all duration-300 border-4 border-white">
-              START YOUR ADVENTURE NOW!
-              <ArrowRight className="w-6 h-6 ml-3" />
+            <Button className="relative bg-gradient-to-r from-yellow-400 to-orange-500 hover:from-yellow-500 hover:to-orange-600 text-black font-black text-sm sm:text-lg md:text-xl px-4 sm:px-8 md:px-12 py-3 sm:py-4 md:py-6 rounded-full shadow-2xl transform hover:scale-110 transition-all duration-300 border-2 sm:border-4 border-white">
+              <span className="hidden sm:inline">START YOUR ADVENTURE NOW!</span>
+              <span className="sm:hidden">START ADVENTURE!</span>
+              <ArrowRight className="w-4 h-4 sm:w-6 sm:h-6 ml-2 sm:ml-3" />
             </Button>
           </div>
           <p className="text-cyan-100 mt-4 text-lg font-bold">
