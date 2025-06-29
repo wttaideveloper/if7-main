@@ -1,6 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { GraduationCap, Heart, TrendingUp, Globe, ArrowRight, Smartphone, Headphones, Book, Users, Zap, Sparkles } from "lucide-react";
 import featuredImage from "@assets/UI IMAGE BG_1751185063592.png";
+import elohimLion from "@assets/LION 2_1751185167822.png";
+import vectorCircle1 from "@assets/VECTOR CIRCLE 1_1751185167823.png";
+import vectorCircle2 from "@assets/VECTOR CIRCLE 2_1751185167823.png";
+import vectorCircle3 from "@assets/VECTOR CIRCLE 3_1751185167823.png";
 import elohimImage1 from "@assets/WhatsApp Image 2025-06-22 at 16.48.32 (1)_1751174210570.jpeg";
 import elohimImage2 from "@assets/WhatsApp Image 2025-06-22 at 16.48.32 (3)_1751174210571.jpeg";
 
@@ -52,28 +56,56 @@ export default function FeaturedPlatform() {
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
           <div className="order-2 lg:order-1 relative group">
-            <img 
-              src={featuredImage} 
-              alt="IBLU App with Elohim the Lion" 
-              className="w-full h-auto rounded-2xl shadow-2xl transform hover:rotate-1 transition-transform duration-300" 
-            />
-            {/* Lion animation overlay */}
-            <div className="absolute bottom-0 right-0 w-32 h-32 pointer-events-none">
-              <div className="w-full h-full rounded-full bg-yellow-400/20 animate-ping absolute"></div>
-              <div className="w-full h-full rounded-full bg-orange-400/30 animate-bounce delay-300 absolute"></div>
-              <div className="absolute inset-0 flex items-center justify-center">
-                <span className="text-2xl animate-pulse">👑</span>
+            {/* Main UI Background */}
+            <div className="relative">
+              <img 
+                src={featuredImage} 
+                alt="IBLU App Interface" 
+                className="w-full h-auto rounded-2xl shadow-2xl transform hover:rotate-1 transition-transform duration-300" 
+              />
+              
+              {/* Animated Vector Circles positioned around the phone */}
+              <img 
+                src={vectorCircle1}
+                alt="Purple Circle"
+                className="absolute -top-8 -right-8 w-24 h-24 animate-pulse opacity-80"
+                style={{animationDelay: '0s'}}
+              />
+              <img 
+                src={vectorCircle2}
+                alt="Blue Circle"
+                className="absolute top-1/4 -left-12 w-32 h-32 animate-bounce opacity-70"
+                style={{animationDelay: '1s'}}
+              />
+              <img 
+                src={vectorCircle3}
+                alt="Gradient Circle"
+                className="absolute bottom-1/4 -right-16 w-28 h-28 animate-pulse opacity-75"
+                style={{animationDelay: '2s'}}
+              />
+              
+              {/* Animated Elohim Lion positioned at bottom right */}
+              <div className="absolute -bottom-12 -right-8 w-48 h-48 z-10">
+                <img 
+                  src={elohimLion}
+                  alt="Elohim the Lion"
+                  className="w-full h-full object-contain animate-bounce drop-shadow-2xl"
+                  style={{animationDelay: '0.5s'}}
+                />
+                {/* Glowing effect around Elohim */}
+                <div className="absolute inset-0 w-full h-full rounded-full bg-yellow-400/20 animate-ping"></div>
               </div>
-            </div>
-            {/* Floating hearts around the lion */}
-            <div className="absolute bottom-10 right-8 animate-bounce delay-500">
-              <span className="text-red-400 text-lg">❤️</span>
-            </div>
-            <div className="absolute bottom-16 right-16 animate-bounce delay-700">
-              <span className="text-yellow-400 text-sm">✨</span>
-            </div>
-            <div className="absolute bottom-20 right-4 animate-bounce delay-1000">
-              <span className="text-blue-400 text-lg">🙏</span>
+              
+              {/* Additional floating elements */}
+              <div className="absolute top-16 right-8 animate-bounce delay-700">
+                <span className="text-yellow-400 text-2xl">✨</span>
+              </div>
+              <div className="absolute bottom-32 left-4 animate-bounce delay-1000">
+                <span className="text-purple-400 text-xl">💫</span>
+              </div>
+              <div className="absolute top-1/2 right-4 animate-pulse delay-500">
+                <span className="text-blue-400 text-lg">🙏</span>
+              </div>
             </div>
           </div>
           
