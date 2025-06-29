@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Rocket, Sparkles } from "lucide-react";
 import heroImage from "@assets/SLIDER 1 WITHOUT TEXT_1751027578845.jpg";
 
 export default function HeroSection() {
@@ -23,14 +24,16 @@ export default function HeroSection() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <Button size="default" className="bg-gradient-to-r from-blue-500 to-purple-600 text-white hover:from-blue-600 hover:to-purple-700 transition-all duration-300 shadow-lg text-sm px-6 py-3 rounded-full font-bold transform hover:scale-105">
-                🚀 Try IBLU Now
+                <Rocket className="w-4 h-4 mr-2 text-white fill-current" />
+                Try IBLU Now
               </Button>
               <Button 
                 variant="outline" 
                 size="default" 
                 className="border-2 border-cyan-400 text-cyan-300 bg-transparent hover:bg-cyan-400 hover:text-blue-800 transition-all duration-300 text-sm px-6 py-3 font-bold rounded-full transform hover:scale-105 shadow-lg"
               >
-                ✨ Learn How It Works
+                <Sparkles className="w-4 h-4 mr-2 text-cyan-300" />
+                Learn How It Works
               </Button>
             </div>
           </div>
