@@ -7,27 +7,27 @@ import elohimImage2 from "@assets/WhatsApp Image 2025-06-22 at 16.48.32 (3)_1751
 export default function FeaturedPlatform() {
   const features = [
     {
-      icon: Smartphone,
-      title: "Mobile Bible App",
-      description: "Access lessons anywhere, anytime!",
+      icon: GraduationCap,
+      title: "Learn from animated Bible guides",
+      description: "Interactive lessons with engaging characters",
       bgGradient: "from-blue-400 to-cyan-400"
     },
     {
-      icon: Headphones,
-      title: "Audio Devotionals",
-      description: "Listen & learn with Elohim",
+      icon: Heart,
+      title: "Walk with Elohim the Lion, your spiritual companion",
+      description: "Guided spiritual journey with your faithful companion",
       bgGradient: "from-purple-400 to-pink-400"
     },
     {
-      icon: Book,
-      title: "Weekly Themes",
-      description: "Dive deep into Scripture topics",
+      icon: TrendingUp,
+      title: "Track growth through spiritual achievements",
+      description: "Monitor your progress and celebrate milestones",
       bgGradient: "from-yellow-400 to-orange-400"
     },
     {
-      icon: Users,
-      title: "Community Connection",
-      description: "Share & grow together",
+      icon: Globe,
+      title: "Join a global learning community",
+      description: "Connect with believers worldwide on their faith journey",
       bgGradient: "from-green-400 to-teal-400"
     }
   ];
