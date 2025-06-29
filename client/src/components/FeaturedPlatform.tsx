@@ -99,7 +99,7 @@ export default function FeaturedPlatform() {
                 <img 
                   src={elohimLion}
                   alt="Elohim the Lion"
-                  className="w-full h-full object-contain animate-bounce"
+                  className="w-full h-full object-contain elohim-jump-across"
                   style={{animationDelay: '0.5s'}}
                 />
               </div>

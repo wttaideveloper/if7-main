@@ -142,3 +142,22 @@
 .float-animation {
   animation: float 6s ease-in-out infinite;
 }
+
+@keyframes jumpAcross {
+  0%, 100% { 
+    transform: translateX(-20px) translateY(0) scale(1); 
+  }
+  25% { 
+    transform: translateX(-10px) translateY(-25px) scale(1.05); 
+  }
+  50% { 
+    transform: translateX(10px) translateY(-15px) scale(1.02); 
+  }
+  75% { 
+    transform: translateX(20px) translateY(-30px) scale(1.08); 
+  }
+}
+
+.elohim-jump-across {
+  animation: jumpAcross 3s ease-in-out infinite;
+}
