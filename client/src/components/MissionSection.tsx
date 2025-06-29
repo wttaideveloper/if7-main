@@ -53,10 +53,10 @@ export default function MissionSection() {
             {/* Animated characters in circular motion */}
             <div className="absolute inset-0 pointer-events-none">
               {/* Boy 1 with VR - Top */}
-              <div className="absolute w-12 h-12 animate-spin" style={{ 
-                top: '15%', 
+              <div className="absolute w-24 h-24 animate-spin" style={{ 
+                top: '10%', 
                 left: '50%', 
-                transformOrigin: '0 150px',
+                transformOrigin: '0 180px',
                 animation: 'spin 8s linear infinite'
               }}>
                 <img 
@@ -67,10 +67,10 @@ export default function MissionSection() {
               </div>
               
               {/* Boy 2 with laptop - Right */}
-              <div className="absolute w-12 h-12" style={{ 
+              <div className="absolute w-24 h-24" style={{ 
                 top: '50%', 
-                right: '15%', 
-                transformOrigin: '-150px 0',
+                right: '10%', 
+                transformOrigin: '-180px 0',
                 animation: 'spin 8s linear infinite 2s'
               }}>
                 <img 
@@ -81,10 +81,10 @@ export default function MissionSection() {
               </div>
               
               {/* Girl with headphones - Bottom */}
-              <div className="absolute w-12 h-12" style={{ 
-                bottom: '15%', 
+              <div className="absolute w-24 h-24" style={{ 
+                bottom: '10%', 
                 left: '50%', 
-                transformOrigin: '0 -150px',
+                transformOrigin: '0 -180px',
                 animation: 'spin 8s linear infinite 4s'
               }}>
                 <img 
@@ -95,10 +95,10 @@ export default function MissionSection() {
               </div>
               
               {/* Lion Elohim - Left */}
-              <div className="absolute w-12 h-12" style={{ 
+              <div className="absolute w-24 h-24" style={{ 
                 top: '50%', 
-                left: '15%', 
-                transformOrigin: '150px 0',
+                left: '10%', 
+                transformOrigin: '180px 0',
                 animation: 'spin 8s linear infinite 6s'
               }}>
                 <img 
