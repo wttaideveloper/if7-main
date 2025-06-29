@@ -8,25 +8,25 @@ export default function FeaturedPlatform() {
   const features = [
     {
       icon: Smartphone,
-      title: "📱 Mobile Bible App",
+      title: "Mobile Bible App",
       description: "Access lessons anywhere, anytime!",
       bgGradient: "from-blue-400 to-cyan-400"
     },
     {
       icon: Headphones,
-      title: "🎧 Audio Devotionals",
+      title: "Audio Devotionals",
       description: "Listen & learn with Elohim",
       bgGradient: "from-purple-400 to-pink-400"
     },
     {
       icon: Book,
-      title: "📖 Weekly Themes",
+      title: "Weekly Themes",
       description: "Dive deep into Scripture topics",
       bgGradient: "from-yellow-400 to-orange-400"
     },
     {
       icon: Users,
-      title: "👥 Community Connection",
+      title: "Community Connection",
       description: "Share & grow together",
       bgGradient: "from-green-400 to-teal-400"
     }
