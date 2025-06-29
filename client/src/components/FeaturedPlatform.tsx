@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { GraduationCap, Heart, TrendingUp, Globe, ArrowRight, Smartphone, Headphones, Book, Users, Zap, Sparkles } from "lucide-react";
-import featuredImage from "@assets/UI IMAGE BG_1751185063592.png";
+import featuredImage from "@assets/UI IMAGE BG (1)_1751188136795.png";
 import elohimLion from "@assets/LION 2_1751185167822.png";
 import vectorCircle1 from "@assets/VECTOR CIRCLE 1_1751185167823.png";
 import vectorCircle2 from "@assets/VECTOR CIRCLE 2_1751185167823.png";
