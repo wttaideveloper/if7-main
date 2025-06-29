@@ -57,7 +57,7 @@ export default function FeaturedPlatform() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
           <div className="order-2 lg:order-1 relative group">
             {/* Main UI Background with exact positioning from reference */}
-            <div className="relative w-full h-screen max-h-[80vh] overflow-hidden">
+            <div className="relative w-full h-[60vh] sm:h-[70vh] lg:h-screen lg:max-h-[80vh] overflow-hidden">
               <img 
                 src={featuredImage} 
                 alt="IBLU App Interface" 

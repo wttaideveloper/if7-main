@@ -53,9 +53,9 @@ export default function MissionSection() {
             {/* Animated characters at four corners */}
             <div className="absolute inset-0 pointer-events-none">
               {/* Boy 1 with VR - Top Left Corner - Gentle Bounce Animation */}
-              <div className="absolute" style={{ 
-                width: '250px',
-                height: '250px',
+              <div className="absolute hidden lg:block" style={{ 
+                width: '200px',
+                height: '200px',
                 top: '20px',
                 left: '20px',
                 animation: 'gentle-bounce 3s ease-in-out infinite'
@@ -68,9 +68,9 @@ export default function MissionSection() {
               </div>
               
               {/* Boy 2 with laptop - Top Right Corner - Simple Jump */}
-              <div className="absolute" style={{ 
-                width: '250px',
-                height: '250px',
+              <div className="absolute hidden lg:block" style={{ 
+                width: '200px',
+                height: '200px',
                 top: '20px',
                 right: '20px',
                 animation: 'simple-jump 2.5s ease-in-out infinite'
@@ -83,9 +83,9 @@ export default function MissionSection() {
               </div>
               
               {/* Girl with headphones - Bottom Left Corner - Gentle Sway */}
-              <div className="absolute" style={{ 
-                width: '250px',
-                height: '250px',
+              <div className="absolute hidden lg:block" style={{ 
+                width: '200px',
+                height: '200px',
                 bottom: '20px',
                 left: '20px',
                 animation: 'swing 4s ease-in-out infinite'
@@ -98,9 +98,9 @@ export default function MissionSection() {
               </div>
               
               {/* Lion Elohim - Bottom Right Corner - Jump Animation */}
-              <div className="absolute" style={{ 
-                width: '250px',
-                height: '250px',
+              <div className="absolute hidden lg:block" style={{ 
+                width: '200px',
+                height: '200px',
                 bottom: '20px',
                 right: '20px',
                 animation: 'jump 2.8s ease-in-out infinite'
