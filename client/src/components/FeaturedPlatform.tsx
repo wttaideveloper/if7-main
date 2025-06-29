@@ -95,7 +95,7 @@ export default function FeaturedPlatform() {
               <div className="absolute top-[42%] left-[25%] w-1.5 h-1.5 bg-purple-300 rounded-full animate-pulse opacity-60" style={{animationDelay: '2.5s'}}></div>
               
               {/* Elohim Lion positioned exactly as in reference image - 60% of screen height */}
-              <div className="absolute bottom-[-10%] right-[-8%] w-[60%] h-[60%] z-30">
+              <div className="absolute bottom-[-10%] right-[-2%] lg:right-[-8%] w-[50%] lg:w-[60%] h-[50%] lg:h-[60%] z-30">
                 <img 
                   src={elohimLion}
                   alt="Elohim the Lion"
