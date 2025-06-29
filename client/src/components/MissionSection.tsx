@@ -47,8 +47,7 @@ export default function MissionSection() {
             />
           </div>
           <div className="w-full md:w-1/2 bg-gradient-to-br from-white to-blue-50 p-8 md:p-12 flex flex-col justify-center">
-            <h3 className="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-2">
-              <Heart className="text-blue-500 w-6 h-6 fill-current" />
+            <h3 className="text-2xl font-bold text-gray-800 mb-8">
               We design tools that:
             </h3>
             <ul className="space-y-6">
