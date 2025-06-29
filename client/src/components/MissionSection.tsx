@@ -1,6 +1,10 @@
 import { Play, Settings, Gamepad2, Users, Star, Heart, BookOpen, Zap, Sparkles } from "lucide-react";
 
 import missionImage from "@assets/BG_1751177283247.png";
+import boy1Image from "@assets/BOY 1_1751177312599.png";
+import boy2Image from "@assets/BOY 2_1751177312600.png";
+import girlImage from "@assets/GIRL_1751177312601.png";
+import lionImage from "@assets/LION 2_1751177312602.png";
 
 export default function MissionSection() {
   const features = [
@@ -39,12 +43,71 @@ export default function MissionSection() {
         </div>
         
         <div className="flex flex-col md:flex-row items-stretch mb-12 rounded-2xl shadow-2xl overflow-hidden">
-          <div className="w-full md:w-1/2 p-8 bg-white flex items-center justify-center">
+          <div className="w-full md:w-1/2 p-8 bg-white flex items-center justify-center relative">
             <img 
               src={missionImage} 
               alt="IFS Mission - Interactive Bible Learning" 
               className="w-4/5 h-auto object-contain" 
             />
+            
+            {/* Animated characters in circular motion */}
+            <div className="absolute inset-0 pointer-events-none">
+              {/* Boy 1 with VR - Top */}
+              <div className="absolute w-12 h-12 animate-spin" style={{ 
+                top: '15%', 
+                left: '50%', 
+                transformOrigin: '0 150px',
+                animation: 'spin 8s linear infinite'
+              }}>
+                <img 
+                  src={boy1Image} 
+                  alt="Boy with VR" 
+                  className="w-full h-full object-contain"
+                />
+              </div>
+              
+              {/* Boy 2 with laptop - Right */}
+              <div className="absolute w-12 h-12" style={{ 
+                top: '50%', 
+                right: '15%', 
+                transformOrigin: '-150px 0',
+                animation: 'spin 8s linear infinite 2s'
+              }}>
+                <img 
+                  src={boy2Image} 
+                  alt="Boy with laptop" 
+                  className="w-full h-full object-contain"
+                />
+              </div>
+              
+              {/* Girl with headphones - Bottom */}
+              <div className="absolute w-12 h-12" style={{ 
+                bottom: '15%', 
+                left: '50%', 
+                transformOrigin: '0 -150px',
+                animation: 'spin 8s linear infinite 4s'
+              }}>
+                <img 
+                  src={girlImage} 
+                  alt="Girl with headphones" 
+                  className="w-full h-full object-contain"
+                />
+              </div>
+              
+              {/* Lion Elohim - Left */}
+              <div className="absolute w-12 h-12" style={{ 
+                top: '50%', 
+                left: '15%', 
+                transformOrigin: '150px 0',
+                animation: 'spin 8s linear infinite 6s'
+              }}>
+                <img 
+                  src={lionImage} 
+                  alt="Elohim the Lion" 
+                  className="w-full h-full object-contain"
+                />
+              </div>
+            </div>
           </div>
           <div className="w-full md:w-1/2 bg-gradient-to-br from-white to-blue-50 p-8 md:p-12 flex flex-col justify-center">
             <h3 className="text-2xl font-bold text-gray-800 mb-8">
