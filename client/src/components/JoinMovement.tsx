@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Church, Home, GraduationCap, MessageCircle, Heart, UserPlus } from "lucide-react";
+import { Church, Home, GraduationCap, Handshake, Heart, UserPlus } from "lucide-react";
 
 export default function JoinMovement() {
   const communities = [
@@ -28,7 +28,7 @@ export default function JoinMovement() {
 
   const actions = [
     {
-      icon: MessageCircle,
+      icon: Handshake,
       title: "Partner With Us",
       description: "Collaborate on faith education",
       bgColor: "bg-gradient-to-r from-blue-500 to-cyan-500",
