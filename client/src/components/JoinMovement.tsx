@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Church, Home, GraduationCap, Handshake, Heart, UserPlus } from "lucide-react";
+import { Church, Home, GraduationCap, Handshake, Gift, UserPlus } from "lucide-react";
 
 export default function JoinMovement() {
   const communities = [
@@ -35,7 +35,7 @@ export default function JoinMovement() {
       emoji: "💬"
     },
     {
-      icon: Heart,
+      icon: Gift,
       title: "Donate",
       description: "Support our mission",
       bgColor: "bg-gradient-to-r from-pink-500 to-red-500",
