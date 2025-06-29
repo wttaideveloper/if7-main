@@ -69,7 +69,7 @@ export default function FeaturedPlatform() {
               <img 
                 src={vectorCircle2}
                 alt="Blue Circle"
-                className="absolute top-[40%] left-[15%] w-16 h-16 animate-pulse opacity-90"
+                className="absolute top-[40%] left-[15%] w-[250px] h-[250px] animate-pulse opacity-90"
                 style={{animationDelay: '1s'}}
               />
               
@@ -77,7 +77,7 @@ export default function FeaturedPlatform() {
               <img 
                 src={vectorCircle1}
                 alt="Purple Circle"
-                className="absolute top-[35%] right-[15%] w-20 h-20 animate-bounce opacity-85"
+                className="absolute top-[35%] right-[15%] w-[250px] h-[250px] animate-bounce opacity-85"
                 style={{animationDelay: '0s'}}
               />
               
@@ -85,7 +85,7 @@ export default function FeaturedPlatform() {
               <img 
                 src={vectorCircle1}
                 alt="Large Purple Circle"
-                className="absolute bottom-[25%] left-[20%] w-24 h-24 animate-pulse opacity-75"
+                className="absolute bottom-[25%] left-[20%] w-[250px] h-[250px] animate-pulse opacity-75"
                 style={{animationDelay: '2s'}}
               />
               
@@ -95,7 +95,7 @@ export default function FeaturedPlatform() {
               <div className="absolute top-[42%] left-[25%] w-1.5 h-1.5 bg-purple-300 rounded-full animate-pulse opacity-60" style={{animationDelay: '2.5s'}}></div>
               
               {/* Elohim Lion positioned at bottom right - exactly as in reference */}
-              <div className="absolute bottom-[8%] right-[8%] w-32 h-32 z-20">
+              <div className="absolute bottom-[8%] right-[8%] w-[250px] h-[250px] z-20">
                 <img 
                   src={elohimLion}
                   alt="Elohim the Lion"
