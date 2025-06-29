@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { GraduationCap, Heart, TrendingUp, Globe, ArrowRight, Smartphone, Headphones, Book, Users } from "lucide-react";
+import { GraduationCap, Heart, TrendingUp, Globe, ArrowRight, Smartphone, Headphones, Book, Users, Rocket } from "lucide-react";
 import featuredImage from "@assets/2ND SEC IMG_1751026002265.png";
 
 export default function FeaturedPlatform() {
@@ -40,8 +40,10 @@ export default function FeaturedPlatform() {
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-6xl font-black text-white mb-6 transform hover:scale-105 transition-transform duration-300">
-            🚀 MEET <span className="text-yellow-300 text-shadow-lg">IBLU</span> 🚀
+          <h2 className="text-4xl md:text-6xl font-black text-white mb-6 transform hover:scale-105 transition-transform duration-300 flex items-center justify-center gap-4">
+            <Rocket className="text-cyan-400 w-12 h-12 md:w-16 md:h-16 fill-current" />
+            MEET <span className="text-yellow-300 text-shadow-lg">IBLU</span> 
+            <Rocket className="text-blue-300 w-12 h-12 md:w-16 md:h-16 fill-current" />
           </h2>
           <p className="text-xl md:text-2xl text-cyan-100 max-w-4xl mx-auto leading-relaxed font-bold">
             Your Interactive Bible Learning Universe is here! Join millions of young believers on an epic spiritual adventure! 🌟
