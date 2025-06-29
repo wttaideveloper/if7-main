@@ -32,7 +32,7 @@ export default function Testimonials() {
             <Quote className="w-8 h-8 text-red-500" />
           </div>
           <h2 className="text-4xl md:text-5xl font-black text-white mb-6">
-            🗨️ TESTIMONIALS
+            TESTIMONIALS
           </h2>
           <p className="text-xl text-pink-100 font-bold">
             Real families, real transformation! ✨
