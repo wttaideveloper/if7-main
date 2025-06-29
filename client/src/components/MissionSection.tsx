@@ -4,7 +4,7 @@ import missionImage from "@assets/BG_1751177283247.png";
 import boy1Image from "@assets/BOY 1_1751177312599.png";
 import boy2Image from "@assets/BOY 2_1751177312600.png";
 import girlImage from "@assets/GIRL_1751177312601.png";
-import lionImage from "@assets/LION 2_1751177312602.png";
+import lionImage from "@assets/LION 1_1751181047999.png";
 
 export default function MissionSection() {
   const features = [
