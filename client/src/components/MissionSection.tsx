@@ -1,6 +1,7 @@
 import { Play, Settings, Gamepad2, Users, Star, Heart, BookOpen, Zap, Sparkles } from "lucide-react";
 
 import missionImage from "@assets/3RD SEC IMG_1751025762127.png";
+import backgroundImage from "@assets/BG_1751177202380.png";
 
 export default function MissionSection() {
   const features = [
@@ -27,8 +28,16 @@ export default function MissionSection() {
   ];
 
   return (
-    <section className="py-16 bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section 
+      className="py-16 bg-cover bg-center bg-no-repeat relative"
+      style={{
+        backgroundImage: `url(${backgroundImage})`
+      }}
+    >
+      {/* Background overlay for better text readability */}
+      <div className="absolute inset-0 bg-white/20"></div>
+      
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6 text-center">
             WHAT WE DO: <span className="text-transparent bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text">The IFS Mission</span>
