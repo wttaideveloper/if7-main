@@ -45,7 +45,7 @@ export default function Header() {
             ))}
             <Button className="bg-gradient-to-r from-cyan-400 to-blue-500 text-white hover:from-cyan-500 hover:to-blue-600 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 rounded-full px-6 py-2 font-bold">
               <Smartphone className="w-4 h-4 mr-2" />
-              📱 Get the App
+              Get the App
             </Button>
           </div>
           
