@@ -50,15 +50,10 @@ export default function MissionSection() {
               className="w-4/5 h-auto object-contain" 
             />
             
-            {/* Animated characters in circular motion */}
-            <div className="absolute inset-0 pointer-events-none overflow-hidden">
-              {/* Boy 1 with VR - Top */}
-              <div className="absolute" style={{ 
-                width: '250px',
-                height: '250px',
-                top: '-75px', 
-                left: 'calc(50% - 125px)', 
-                transformOrigin: '125px 250px',
+            {/* Animated characters at four corners */}
+            <div className="absolute inset-0 pointer-events-none">
+              {/* Boy 1 with VR - Top Left Corner */}
+              <div className="absolute w-24 h-24 top-4 left-4" style={{ 
                 animation: 'spin 8s linear infinite'
               }}>
                 <img 
@@ -68,13 +63,8 @@ export default function MissionSection() {
                 />
               </div>
               
-              {/* Boy 2 with laptop - Right */}
-              <div className="absolute" style={{ 
-                width: '250px',
-                height: '250px',
-                top: 'calc(50% - 125px)', 
-                right: '-75px', 
-                transformOrigin: '-125px 125px',
+              {/* Boy 2 with laptop - Top Right Corner */}
+              <div className="absolute w-24 h-24 top-4 right-4" style={{ 
                 animation: 'spin 8s linear infinite 2s'
               }}>
                 <img 
@@ -84,13 +74,8 @@ export default function MissionSection() {
                 />
               </div>
               
-              {/* Girl with headphones - Bottom */}
-              <div className="absolute" style={{ 
-                width: '250px',
-                height: '250px',
-                bottom: '-75px', 
-                left: 'calc(50% - 125px)', 
-                transformOrigin: '125px -125px',
+              {/* Girl with headphones - Bottom Left Corner */}
+              <div className="absolute w-24 h-24 bottom-4 left-4" style={{ 
                 animation: 'spin 8s linear infinite 4s'
               }}>
                 <img 
@@ -100,13 +85,8 @@ export default function MissionSection() {
                 />
               </div>
               
-              {/* Lion Elohim - Left */}
-              <div className="absolute" style={{ 
-                width: '250px',
-                height: '250px',
-                top: 'calc(50% - 125px)', 
-                left: '-75px', 
-                transformOrigin: '250px 125px',
+              {/* Lion Elohim - Bottom Right Corner */}
+              <div className="absolute w-24 h-24 bottom-4 right-4" style={{ 
                 animation: 'spin 8s linear infinite 6s'
               }}>
                 <img 
