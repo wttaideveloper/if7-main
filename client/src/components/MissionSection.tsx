@@ -67,13 +67,13 @@ export default function MissionSection() {
                 />
               </div>
               
-              {/* Boy 2 with laptop - Top Right Corner - Scale Pulse */}
+              {/* Boy 2 with laptop - Top Right Corner - Simple Jump */}
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
                 top: '20px',
                 right: '20px',
-                animation: 'pulse 2.5s ease-in-out infinite'
+                animation: 'simple-jump 2.5s ease-in-out infinite'
               }}>
                 <img 
                   src={boy2Image} 
