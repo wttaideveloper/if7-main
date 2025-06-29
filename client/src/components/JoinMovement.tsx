@@ -86,7 +86,6 @@ export default function JoinMovement() {
               const IconComponent = community.icon;
               return (
                 <div key={index} className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-full px-6 py-4 border border-white/20 hover:border-cyan-400/50 transition-all duration-300">
-                  <div className="text-3xl">{community.emoji}</div>
                   <div className="w-12 h-12 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center">
                     <IconComponent className="w-6 h-6 text-white" />
                   </div>
@@ -111,8 +110,7 @@ export default function JoinMovement() {
               return (
                 <div key={index} className="group cursor-pointer">
                   <div className="flex items-center space-x-4 bg-white/10 backdrop-blur-sm rounded-2xl px-8 py-4 border border-white/20 hover:border-cyan-400/50 transition-all duration-300 hover:shadow-xl">
-                    <div className="text-2xl">{action.emoji}</div>
-                    <div className="w-12 h-12 bg-gradient-to-br from-cyan-400 to-purple-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                    <div className="w-12 h-12 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                       <IconComponent className="w-6 h-6 text-white" />
                     </div>
                     <div>
