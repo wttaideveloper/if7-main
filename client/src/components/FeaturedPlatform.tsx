@@ -85,7 +85,7 @@ export default function FeaturedPlatform() {
               <img 
                 src={vectorCircle1}
                 alt="Large Purple Circle"
-                className="absolute bottom-[25%] left-[20%] w-[100px] h-[100px] opacity-75 float-animation"
+                className="absolute bottom-[15%] left-[20%] w-[100px] h-[100px] opacity-75 float-animation"
                 style={{animationDelay: '2s'}}
               />
               
