@@ -60,7 +60,7 @@ export default function WhyItWorks() {
 
         <div className="text-center">
           <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-black text-lg px-8 py-4 rounded-full shadow-2xl transform hover:scale-105 transition-all duration-300">
-            📖 Learn Our Full Approach
+            Learn Our Full Approach
             <ArrowRight className="w-5 h-5 ml-2" />
           </Button>
         </div>
