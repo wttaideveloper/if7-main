@@ -8,7 +8,7 @@ export default function Footer() {
         {/* Newsletter Signup */}
         <div className="text-center mb-12">
           <h3 className="text-2xl font-black text-white mb-4">
-            📧 Stay Connected with IFS!
+            Stay Connected with IFS!
           </h3>
           <p className="text-gray-300 mb-6">Get the latest updates on IBLU and faith education</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
