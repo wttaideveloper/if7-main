@@ -51,13 +51,13 @@ export default function MissionSection() {
             />
             
             {/* Animated characters at four corners */}
-            <div className="absolute inset-0 pointer-events-none overflow-hidden">
+            <div className="absolute inset-0 pointer-events-none">
               {/* Boy 1 with VR - Top Left Corner */}
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
-                top: '-50px',
-                left: '-50px',
+                top: '20px',
+                left: '20px',
                 animation: 'spin 8s linear infinite'
               }}>
                 <img 
@@ -71,8 +71,8 @@ export default function MissionSection() {
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
-                top: '-50px',
-                right: '-50px',
+                top: '20px',
+                right: '20px',
                 animation: 'spin 8s linear infinite 2s'
               }}>
                 <img 
@@ -86,8 +86,8 @@ export default function MissionSection() {
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
-                bottom: '-50px',
-                left: '-50px',
+                bottom: '20px',
+                left: '20px',
                 animation: 'spin 8s linear infinite 4s'
               }}>
                 <img 
@@ -101,8 +101,8 @@ export default function MissionSection() {
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
-                bottom: '-50px',
-                right: '-50px',
+                bottom: '20px',
+                right: '20px',
                 animation: 'spin 8s linear infinite 6s'
               }}>
                 <img 
