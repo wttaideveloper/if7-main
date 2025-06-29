@@ -52,13 +52,13 @@ export default function MissionSection() {
             
             {/* Animated characters at four corners */}
             <div className="absolute inset-0 pointer-events-none">
-              {/* Boy 1 with VR - Top Left Corner */}
+              {/* Boy 1 with VR - Top Left Corner - Bounce Animation */}
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
                 top: '20px',
                 left: '20px',
-                animation: 'spin 8s linear infinite'
+                animation: 'bounce 3s ease-in-out infinite'
               }}>
                 <img 
                   src={boy1Image} 
@@ -67,13 +67,13 @@ export default function MissionSection() {
                 />
               </div>
               
-              {/* Boy 2 with laptop - Top Right Corner */}
+              {/* Boy 2 with laptop - Top Right Corner - Scale Pulse */}
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
                 top: '20px',
                 right: '20px',
-                animation: 'spin 8s linear infinite 2s'
+                animation: 'pulse 2.5s ease-in-out infinite'
               }}>
                 <img 
                   src={boy2Image} 
@@ -82,13 +82,13 @@ export default function MissionSection() {
                 />
               </div>
               
-              {/* Girl with headphones - Bottom Left Corner */}
+              {/* Girl with headphones - Bottom Left Corner - Gentle Sway */}
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
                 bottom: '20px',
                 left: '20px',
-                animation: 'spin 8s linear infinite 4s'
+                animation: 'swing 4s ease-in-out infinite'
               }}>
                 <img 
                   src={girlImage} 
@@ -97,13 +97,13 @@ export default function MissionSection() {
                 />
               </div>
               
-              {/* Lion Elohim - Bottom Right Corner */}
+              {/* Lion Elohim - Bottom Right Corner - Wiggle Animation */}
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
                 bottom: '20px',
                 right: '20px',
-                animation: 'spin 8s linear infinite 6s'
+                animation: 'wiggle 3.5s ease-in-out infinite'
               }}>
                 <img 
                   src={lionImage} 
