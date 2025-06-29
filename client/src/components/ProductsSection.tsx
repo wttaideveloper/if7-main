@@ -34,36 +34,6 @@ export default function ProductsSection() {
       rating: 4.7,
       reviews: 203,
       description: "Set of 6 colorful Elohim character magnets"
-    },
-    {
-      id: 4,
-      name: "ELOHIM Hoodie",
-      price: 39.99,
-      originalPrice: 49.99,
-      image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop",
-      rating: 4.9,
-      reviews: 127,
-      description: "Cozy fleece hoodie with large Elohim print"
-    },
-    {
-      id: 5,
-      name: "ELOHIM Water Bottle",
-      price: 16.99,
-      originalPrice: 21.99,
-      image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop",
-      rating: 4.6,
-      reviews: 94,
-      description: "Stainless steel bottle with inspirational verses"
-    },
-    {
-      id: 6,
-      name: "ELOHIM Notebook",
-      price: 14.99,
-      originalPrice: 18.99,
-      image: notebookImage,
-      rating: 4.8,
-      reviews: 76,
-      description: "Journal with Bible study prompts and Elohim artwork"
     }
   ];
 
