@@ -61,7 +61,8 @@ export default function FeaturedPlatform() {
               <img 
                 src={featuredImage} 
                 alt="IBLU App Interface" 
-                className="w-full h-auto rounded-2xl shadow-2xl transform hover:rotate-1 transition-transform duration-300" 
+                className="w-full h-auto transform hover:rotate-1 transition-transform duration-300" 
+                style={{backgroundColor: 'transparent'}}
               />
               
               {/* Blue circle - upper left inside phone */}
