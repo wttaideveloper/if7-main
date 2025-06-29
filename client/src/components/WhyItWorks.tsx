@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Heart, Brain, Book } from "lucide-react";
+import { ArrowRight, Heart, Brain, Book, Target } from "lucide-react";
 
 export default function WhyItWorks() {
   const approaches = [
@@ -30,8 +30,9 @@ export default function WhyItWorks() {
     <section className="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-black text-gray-800 mb-6">
-            🎯 WHY IT WORKS: <span className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">Our FaithTech Approach</span>
+          <h2 className="text-4xl md:text-5xl font-black text-gray-800 mb-6 flex items-center justify-center gap-3">
+            <Target className="text-blue-600 w-10 h-10 fill-current" />
+            WHY IT WORKS: <span className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">Our FaithTech Approach</span>
           </h2>
           <p className="text-xl text-gray-700 max-w-3xl mx-auto font-semibold">
             We blend theology, technology, and pedagogy to build faith that lasts.
