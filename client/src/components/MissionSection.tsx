@@ -97,13 +97,13 @@ export default function MissionSection() {
                 />
               </div>
               
-              {/* Lion Elohim - Bottom Right Corner - Wiggle Animation */}
+              {/* Lion Elohim - Bottom Right Corner - Jump Animation */}
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
                 bottom: '20px',
                 right: '20px',
-                animation: 'wiggle 3.5s ease-in-out infinite'
+                animation: 'jump 2.8s ease-in-out infinite'
               }}>
                 <img 
                   src={lionImage} 
