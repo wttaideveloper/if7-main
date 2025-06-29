@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-br from-gray-900 via-black to-gray-800 text-white py-16">
+    <footer className="bg-gradient-to-br from-blue-900 via-purple-900 to-cyan-900 text-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Newsletter Signup */}
         <div className="text-center mb-12">
