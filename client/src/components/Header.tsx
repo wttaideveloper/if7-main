@@ -19,14 +19,14 @@ export default function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 bg-black bg-opacity-30 shadow-lg z-50 backdrop-blur-sm">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-18 py-2">
+        <div className="flex justify-between items-center h-16 sm:h-18 py-2">
           {/* Logo */}
           <div className="flex-shrink-0">
             <div className="flex items-center hover:scale-105 transition-transform duration-300">
               <img 
                 src={ifsLogo} 
                 alt="Interactive Faith Solutions" 
-                className="h-20 w-auto drop-shadow-sm"
+                className="h-16 sm:h-18 lg:h-20 w-auto drop-shadow-sm"
               />
             </div>
           </div>
