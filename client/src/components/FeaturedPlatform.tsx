@@ -94,17 +94,17 @@ export default function FeaturedPlatform() {
               <div className="absolute top-[38%] right-[30%] w-1.5 h-1.5 bg-purple-400 rounded-full animate-bounce opacity-70" style={{animationDelay: '1.5s'}}></div>
               <div className="absolute top-[42%] left-[25%] w-1.5 h-1.5 bg-purple-300 rounded-full animate-pulse opacity-60" style={{animationDelay: '2.5s'}}></div>
               
-              {/* Elohim Lion jumping out of the mobile screen */}
-              <div className="absolute bottom-[-15%] right-[-5%] w-[350px] h-[350px] z-30">
+              {/* Elohim Lion positioned exactly as in reference image */}
+              <div className="absolute bottom-[-10%] right-[-8%] w-[320px] h-[320px] z-30">
                 <img 
                   src={elohimLion}
                   alt="Elohim the Lion"
                   className="w-full h-full object-contain animate-bounce drop-shadow-2xl"
-                  style={{animationDelay: '0.5s', transform: 'rotate(-5deg)'}}
+                  style={{animationDelay: '0.5s'}}
                 />
                 {/* Enhanced glowing effect for jumping out effect */}
-                <div className="absolute inset-0 w-full h-full rounded-full bg-yellow-400/20 animate-ping"></div>
-                <div className="absolute inset-0 w-full h-full rounded-full bg-orange-400/15 animate-pulse"></div>
+                <div className="absolute inset-0 w-full h-full rounded-full bg-yellow-400/15 animate-ping"></div>
+                <div className="absolute inset-0 w-full h-full rounded-full bg-orange-400/10 animate-pulse"></div>
               </div>
             </div>
           </div>
