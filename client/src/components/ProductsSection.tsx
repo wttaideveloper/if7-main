@@ -1,5 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ShoppingCart, Star } from "lucide-react";
+import elohimMagnetImage from "@assets/LION 1_1751181047999.png";
+import notebookImage from "@assets/3RD SEC IMG_1751177424163.png";
 
 export default function ProductsSection() {
   const products = [
@@ -28,7 +30,7 @@ export default function ProductsSection() {
       name: "ELOHIM Fridge Magnets",
       price: 12.99,
       originalPrice: 15.99,
-      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop",
+      image: elohimMagnetImage,
       rating: 4.7,
       reviews: 203,
       description: "Set of 6 colorful Elohim character magnets"
@@ -58,7 +60,7 @@ export default function ProductsSection() {
       name: "ELOHIM Notebook",
       price: 14.99,
       originalPrice: 18.99,
-      image: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&h=400&fit=crop",
+      image: notebookImage,
       rating: 4.8,
       reviews: 76,
       description: "Journal with Bible study prompts and Elohim artwork"
