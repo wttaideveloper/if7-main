@@ -56,7 +56,7 @@ export default function FeaturedPlatform() {
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
           <div className="order-2 lg:order-1 relative group">
-            {/* Main UI Background */}
+            {/* Main UI Background with exact positioning from reference */}
             <div className="relative">
               <img 
                 src={featuredImage} 
@@ -64,47 +64,45 @@ export default function FeaturedPlatform() {
                 className="w-full h-auto rounded-2xl shadow-2xl transform hover:rotate-1 transition-transform duration-300" 
               />
               
-              {/* Animated Vector Circles positioned around the phone */}
-              <img 
-                src={vectorCircle1}
-                alt="Purple Circle"
-                className="absolute -top-8 -right-8 w-24 h-24 animate-pulse opacity-80"
-                style={{animationDelay: '0s'}}
-              />
+              {/* Blue circle - upper left inside phone */}
               <img 
                 src={vectorCircle2}
                 alt="Blue Circle"
-                className="absolute top-1/4 -left-12 w-32 h-32 animate-bounce opacity-70"
+                className="absolute top-[40%] left-[15%] w-16 h-16 animate-pulse opacity-90"
                 style={{animationDelay: '1s'}}
               />
+              
+              {/* Purple circle - upper right inside phone */}
               <img 
-                src={vectorCircle3}
-                alt="Gradient Circle"
-                className="absolute bottom-1/4 -right-16 w-28 h-28 animate-pulse opacity-75"
+                src={vectorCircle1}
+                alt="Purple Circle"
+                className="absolute top-[35%] right-[15%] w-20 h-20 animate-bounce opacity-85"
+                style={{animationDelay: '0s'}}
+              />
+              
+              {/* Large purple circle - bottom left of phone */}
+              <img 
+                src={vectorCircle1}
+                alt="Large Purple Circle"
+                className="absolute bottom-[25%] left-[20%] w-24 h-24 animate-pulse opacity-75"
                 style={{animationDelay: '2s'}}
               />
               
-              {/* Animated Elohim Lion positioned at bottom right */}
-              <div className="absolute -bottom-12 -right-8 w-48 h-48 z-10">
+              {/* Small purple dots scattered - matching reference positions */}
+              <div className="absolute top-[32%] right-[25%] w-2 h-2 bg-purple-500 rounded-full animate-pulse opacity-80"></div>
+              <div className="absolute top-[38%] right-[30%] w-1.5 h-1.5 bg-purple-400 rounded-full animate-bounce opacity-70" style={{animationDelay: '1.5s'}}></div>
+              <div className="absolute top-[42%] left-[25%] w-1.5 h-1.5 bg-purple-300 rounded-full animate-pulse opacity-60" style={{animationDelay: '2.5s'}}></div>
+              
+              {/* Elohim Lion positioned at bottom right - exactly as in reference */}
+              <div className="absolute bottom-[8%] right-[8%] w-32 h-32 z-20">
                 <img 
                   src={elohimLion}
                   alt="Elohim the Lion"
                   className="w-full h-full object-contain animate-bounce drop-shadow-2xl"
                   style={{animationDelay: '0.5s'}}
                 />
-                {/* Glowing effect around Elohim */}
-                <div className="absolute inset-0 w-full h-full rounded-full bg-yellow-400/20 animate-ping"></div>
-              </div>
-              
-              {/* Additional floating elements */}
-              <div className="absolute top-16 right-8 animate-bounce delay-700">
-                <span className="text-yellow-400 text-2xl">✨</span>
-              </div>
-              <div className="absolute bottom-32 left-4 animate-bounce delay-1000">
-                <span className="text-purple-400 text-xl">💫</span>
-              </div>
-              <div className="absolute top-1/2 right-4 animate-pulse delay-500">
-                <span className="text-blue-400 text-lg">🙏</span>
+                {/* Subtle glowing effect */}
+                <div className="absolute inset-0 w-full h-full rounded-full bg-yellow-400/10 animate-ping"></div>
               </div>
             </div>
           </div>
