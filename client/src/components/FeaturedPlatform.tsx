@@ -99,7 +99,7 @@ export default function FeaturedPlatform() {
                 <img 
                   src={elohimLion}
                   alt="Elohim the Lion"
-                  className="w-full h-full object-contain animate-bounce drop-shadow-2xl"
+                  className="w-full h-full object-contain animate-bounce"
                   style={{animationDelay: '0.5s'}}
                 />
                 {/* Enhanced glowing effect for jumping out effect */}
