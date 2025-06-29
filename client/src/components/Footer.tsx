@@ -71,6 +71,9 @@ export default function Footer() {
           <p className="text-gray-400 text-sm">
             <strong>IFS © 2025</strong> | All rights reserved | Built with faith and innovation
           </p>
+          <p className="text-gray-500 text-xs mt-2">
+            Developed by <a href="https://wisdomtoothtechnologies.com" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 transition-colors">Wisdom Tooth Technologies</a>
+          </p>
         </div>
       </div>
     </footer>
