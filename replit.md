@@ -96,6 +96,14 @@ IFS7 White is a React-based web application for Interactive Faith Solutions (IFS
 ```
 Changelog:
 - June 27, 2025. Initial setup
+- June 29, 2025. Added character animations to mission section:
+  * Replaced purple background image (BG_1751177283247.png)
+  * Added 4 character animations at corners (250px size)
+  * Boy with VR: gentle bounce animation
+  * Boy with laptop: simple jump animation 
+  * Girl with headphones: sway animation
+  * Lion Elohim: dynamic jump with scale (LION 1_1751181047999.png)
+  * Custom CSS keyframes for all animations
 ```
 
 ## User Preferences
