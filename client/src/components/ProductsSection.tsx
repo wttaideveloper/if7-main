@@ -1,7 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { ShoppingCart, Star } from "lucide-react";
-import elohimMagnetImage from "@assets/LION 1_1751181047999.png";
-import notebookImage from "@assets/3RD SEC IMG_1751177424163.png";
+import elohimTshirtImage from "@assets/T-SHIRT_1751199294666.png";
+import elohimCapImage from "@assets/CAP_1751199294666.png";
+import elohimBottleImage from "@assets/BOTLLE_1751199294664.png";
 
 export default function ProductsSection() {
   const products = [
@@ -10,7 +11,7 @@ export default function ProductsSection() {
       name: "ELOHIM T-Shirt",
       price: 24.99,
       originalPrice: 29.99,
-      image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop",
+      image: elohimTshirtImage,
       rating: 4.8,
       reviews: 156,
       description: "Premium cotton t-shirt featuring Elohim the Lion design"
@@ -20,20 +21,20 @@ export default function ProductsSection() {
       name: "ELOHIM Baseball Cap",
       price: 19.99,
       originalPrice: 24.99,
-      image: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400&h=400&fit=crop",
+      image: elohimCapImage,
       rating: 4.9,
       reviews: 89,
       description: "Adjustable cap with embroidered Elohim logo"
     },
     {
       id: 3,
-      name: "ELOHIM Fridge Magnets",
-      price: 12.99,
-      originalPrice: 15.99,
-      image: elohimMagnetImage,
-      rating: 4.7,
-      reviews: 203,
-      description: "Set of 6 colorful Elohim character magnets"
+      name: "ELOHIM Water Bottle",
+      price: 16.99,
+      originalPrice: 21.99,
+      image: elohimBottleImage,
+      rating: 4.6,
+      reviews: 94,
+      description: "Stainless steel bottle with inspirational verses"
     }
   ];
 

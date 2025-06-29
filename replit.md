@@ -108,7 +108,8 @@ Changelog:
   * Changed "MEET IBLU" to "FEATURED PLATFORM: IBLU"
   * Updated platform description to professional messaging
   * Replaced feature points with spiritual learning focus
-  * Added ELOHIM merchandise section with 6 products
+  * Added ELOHIM merchandise section with 3 products
+  * Integrated authentic ELOHIM merchandise images (T-shirt, cap, water bottle)
   * Integrated shopping cart functionality with pricing
 ```
 
