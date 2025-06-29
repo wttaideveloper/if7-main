@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Heart, Brain, Book, Lightbulb } from "lucide-react";
+import { ArrowRight, Heart, Monitor, Book, Lightbulb } from "lucide-react";
 
 export default function WhyItWorks() {
   const approaches = [
@@ -11,7 +11,7 @@ export default function WhyItWorks() {
       bgColor: "from-blue-100 to-blue-200"
     },
     {
-      icon: Brain,
+      icon: Monitor,
       title: "Technology", 
       description: "Cutting-edge digital tools",
       color: "text-purple-600",
