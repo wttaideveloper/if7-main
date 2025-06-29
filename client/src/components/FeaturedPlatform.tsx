@@ -82,9 +82,7 @@ export default function FeaturedPlatform() {
               <h3 className="text-3xl md:text-4xl font-black text-white mb-4">
                 Meet Elohim, Your Spiritual Guide!
               </h3>
-              <p className="text-lg text-cyan-100 font-semibold">
-                Learn with our friendly lion companion through interactive lessons, devotionals, and community activities!
-              </p>
+
             </div>
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
