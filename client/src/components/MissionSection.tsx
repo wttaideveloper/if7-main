@@ -67,18 +67,6 @@ export default function MissionSection() {
         </div>
         
         <div className="bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-3xl p-8 md:p-12 text-center shadow-2xl border-4 border-yellow-300 relative overflow-hidden">
-          <div className="absolute top-4 left-4">
-            <Heart className="text-cyan-400 w-8 h-8 fill-current" />
-          </div>
-          <div className="absolute top-4 right-4">
-            <BookOpen className="text-blue-300 w-8 h-8" />
-          </div>
-          <div className="absolute bottom-4 left-4">
-            <Zap className="text-purple-300 w-8 h-8 fill-current" />
-          </div>
-          <div className="absolute bottom-4 right-4">
-            <Sparkles className="text-cyan-300 w-8 h-8" />
-          </div>
           <blockquote className="text-xl md:text-2xl font-bold leading-relaxed relative z-10">
             "We believe everyone deserves a dynamic, meaningful relationship with God—powered by the best in education, animation, and AI!"
           </blockquote>
