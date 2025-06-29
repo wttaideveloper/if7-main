@@ -14,7 +14,7 @@ export default function ProductsSection() {
       image: elohimTshirtImage,
       rating: 4.8,
       reviews: 156,
-      description: "Premium cotton t-shirt featuring Elohim the Lion design"
+      description: "Premium cotton t-shirt featuring Elohim the Lion"
     },
     {
       id: 2,
