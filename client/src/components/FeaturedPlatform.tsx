@@ -69,7 +69,7 @@ export default function FeaturedPlatform() {
               <img 
                 src={vectorCircle2}
                 alt="Blue Circle"
-                className="absolute top-[40%] left-[15%] w-[150px] h-[150px] opacity-90 float-animation"
+                className="absolute top-[40%] left-[15%] w-[100px] h-[100px] opacity-90 float-animation"
                 style={{animationDelay: '1s'}}
               />
               
@@ -77,7 +77,7 @@ export default function FeaturedPlatform() {
               <img 
                 src={vectorCircle1}
                 alt="Purple Circle"
-                className="absolute top-[35%] right-[15%] w-[150px] h-[150px] opacity-85 float-animation"
+                className="absolute top-[35%] right-[15%] w-[100px] h-[100px] opacity-85 float-animation"
                 style={{animationDelay: '0s'}}
               />
               
@@ -85,7 +85,7 @@ export default function FeaturedPlatform() {
               <img 
                 src={vectorCircle1}
                 alt="Large Purple Circle"
-                className="absolute bottom-[25%] left-[20%] w-[150px] h-[150px] opacity-75 float-animation"
+                className="absolute bottom-[25%] left-[20%] w-[100px] h-[100px] opacity-75 float-animation"
                 style={{animationDelay: '2s'}}
               />
               
