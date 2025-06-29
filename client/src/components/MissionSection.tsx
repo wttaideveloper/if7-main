@@ -1,6 +1,6 @@
 import { Play, Settings, Gamepad2, Users, Star, Heart, BookOpen, Zap, Sparkles } from "lucide-react";
 
-import missionImage from "@assets/3RD SEC IMG_1751025762127.png";
+import missionImage from "@assets/BG_1751177283247.png";
 
 export default function MissionSection() {
   const features = [
