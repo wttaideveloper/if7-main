@@ -16,7 +16,7 @@ export default function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center min-h-screen pt-24">
           <div className="text-left w-full sm:w-3/4 md:w-2/3 lg:w-1/2 xl:w-2/5">
-            <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-tight mb-4" style={{textShadow: 'none'}}>
+            <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-tight mb-4 font-serif" style={{textShadow: 'none'}}>
               Faith Meets Innovation. <span className="text-cyan-300">Learning the Bible</span> Will Never Be the Same.
             </h1>
             <p className="text-sm sm:text-base md:text-lg text-gray-200 mb-6 leading-relaxed" style={{textShadow: 'none'}}>
