@@ -30,8 +30,7 @@ export default function WhyItWorks() {
     <section className="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-black text-gray-800 mb-6 flex items-center justify-center gap-3">
-            <Lightbulb className="text-cyan-500 w-10 h-10 fill-current" />
+          <h2 className="text-4xl md:text-5xl font-black text-gray-800 mb-6 text-center">
             WHY IT WORKS: <span className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">Our FaithTech Approach</span>
           </h2>
           <p className="text-xl text-gray-700 max-w-3xl mx-auto font-semibold">
