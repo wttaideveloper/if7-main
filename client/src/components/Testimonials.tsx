@@ -75,7 +75,7 @@ export default function Testimonials() {
         <div className="text-center mt-16">
           <div className="inline-flex items-center space-x-4 bg-white/20 backdrop-blur-sm rounded-full px-8 py-4 border border-white/30">
             <Users className="w-6 h-6 text-white" />
-            <span className="text-white font-black text-lg">Join 1M+ Happy Families Worldwide! 🌍</span>
+            <span className="text-white font-black text-lg">Join 1M+ Happy Families Worldwide!</span>
           </div>
         </div>
       </div>

@@ -115,7 +115,7 @@ export default function FeaturedPlatform() {
             </Button>
           </div>
           <p className="text-cyan-100 mt-4 text-lg font-bold">
-            Join over 1 million young believers worldwide! 🌍
+            Join over 1 million young believers worldwide!
           </p>
         </div>
       </div>
