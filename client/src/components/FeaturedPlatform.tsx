@@ -81,10 +81,8 @@ export default function FeaturedPlatform() {
           
           <div className="order-1 lg:order-2 space-y-8">
             <div className="text-center lg:text-left mb-8">
-              <h3 className="text-3xl md:text-4xl font-black text-white mb-4 flex items-center justify-center lg:justify-start gap-4">
-                <img src={elohimImage1} alt="Elohim Lion" className="w-12 h-12 rounded-full object-cover" />
+              <h3 className="text-3xl md:text-4xl font-black text-white mb-4">
                 Meet Elohim, Your Spiritual Guide!
-                <img src={elohimImage2} alt="Elohim Lion" className="w-12 h-12 rounded-full object-cover" />
               </h3>
               <p className="text-lg text-cyan-100 font-semibold">
                 Learn with our friendly lion companion through interactive lessons, devotionals, and community activities!
