@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Heart, Monitor, Book, Lightbulb } from "lucide-react";
+import { ArrowRight, GraduationCap, Monitor, Book, Lightbulb } from "lucide-react";
 
 export default function WhyItWorks() {
   const approaches = [
@@ -18,7 +18,7 @@ export default function WhyItWorks() {
       bgColor: "from-purple-100 to-purple-200"
     },
     {
-      icon: Heart,
+      icon: GraduationCap,
       title: "Pedagogy",
       description: "Proven teaching methods",
       color: "text-cyan-600", 
