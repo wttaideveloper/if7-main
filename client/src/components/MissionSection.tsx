@@ -51,9 +51,13 @@ export default function MissionSection() {
             />
             
             {/* Animated characters at four corners */}
-            <div className="absolute inset-0 pointer-events-none">
+            <div className="absolute inset-0 pointer-events-none overflow-hidden">
               {/* Boy 1 with VR - Top Left Corner */}
-              <div className="absolute w-24 h-24 top-4 left-4" style={{ 
+              <div className="absolute" style={{ 
+                width: '250px',
+                height: '250px',
+                top: '-50px',
+                left: '-50px',
                 animation: 'spin 8s linear infinite'
               }}>
                 <img 
@@ -64,7 +68,11 @@ export default function MissionSection() {
               </div>
               
               {/* Boy 2 with laptop - Top Right Corner */}
-              <div className="absolute w-24 h-24 top-4 right-4" style={{ 
+              <div className="absolute" style={{ 
+                width: '250px',
+                height: '250px',
+                top: '-50px',
+                right: '-50px',
                 animation: 'spin 8s linear infinite 2s'
               }}>
                 <img 
@@ -75,7 +83,11 @@ export default function MissionSection() {
               </div>
               
               {/* Girl with headphones - Bottom Left Corner */}
-              <div className="absolute w-24 h-24 bottom-4 left-4" style={{ 
+              <div className="absolute" style={{ 
+                width: '250px',
+                height: '250px',
+                bottom: '-50px',
+                left: '-50px',
                 animation: 'spin 8s linear infinite 4s'
               }}>
                 <img 
@@ -86,7 +98,11 @@ export default function MissionSection() {
               </div>
               
               {/* Lion Elohim - Bottom Right Corner */}
-              <div className="absolute w-24 h-24 bottom-4 right-4" style={{ 
+              <div className="absolute" style={{ 
+                width: '250px',
+                height: '250px',
+                bottom: '-50px',
+                right: '-50px',
                 animation: 'spin 8s linear infinite 6s'
               }}>
                 <img 
