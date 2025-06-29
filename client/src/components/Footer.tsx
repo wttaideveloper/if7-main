@@ -4,9 +4,8 @@ import logoImage from "@assets/lo1_1751018337327.png";
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-r from-black/80 via-blue-900/50 to-purple-900/50 text-white py-16 relative">
-      <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-blue-800/40 to-purple-800/40"></div>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <footer className="bg-blue-900 text-white py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Newsletter Signup */}
         <div className="text-center mb-12">
           <h3 className="text-2xl font-black text-white mb-4">
