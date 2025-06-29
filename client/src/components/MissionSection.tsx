@@ -52,13 +52,13 @@ export default function MissionSection() {
             
             {/* Animated characters at four corners */}
             <div className="absolute inset-0 pointer-events-none">
-              {/* Boy 1 with VR - Top Left Corner - Bounce Animation */}
+              {/* Boy 1 with VR - Top Left Corner - Gentle Bounce Animation */}
               <div className="absolute" style={{ 
                 width: '250px',
                 height: '250px',
                 top: '20px',
                 left: '20px',
-                animation: 'bounce 3s ease-in-out infinite'
+                animation: 'gentle-bounce 3s ease-in-out infinite'
               }}>
                 <img 
                   src={boy1Image} 
