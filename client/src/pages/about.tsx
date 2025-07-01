@@ -139,6 +139,69 @@ export default function About() {
         </div>
       </section>
 
+      {/* Team Story Section */}
+      <section className="py-16 px-4 bg-gradient-to-br from-purple-100 to-blue-100">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold text-gray-800 mb-6">Our Story</h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Founded by passionate educators and technology innovators who saw the need for engaging biblical education
+            </p>
+          </div>
+          
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="bg-white rounded-3xl p-8 shadow-xl">
+              <h3 className="text-2xl font-bold text-gray-800 mb-4">The Beginning</h3>
+              <p className="text-gray-600 text-lg leading-relaxed mb-4">
+                IFS7 White was born from a simple observation: children today learn differently than previous generations. 
+                They're digital natives who expect interactive, engaging content that captures their imagination.
+              </p>
+              <p className="text-gray-600 text-lg leading-relaxed">
+                Our founders, combining decades of experience in education and technology, set out to create a platform 
+                that would make Scripture as engaging as their favorite games and shows.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-3xl p-8 shadow-xl">
+              <h3 className="text-2xl font-bold text-gray-800 mb-4">Our Vision</h3>
+              <p className="text-gray-600 text-lg leading-relaxed mb-4">
+                We envision a world where every child looks forward to learning about faith, where families gather 
+                around technology not to be entertained, but to grow together spiritually.
+              </p>
+              <p className="text-gray-600 text-lg leading-relaxed">
+                Through IBLU, we're not just teaching Bible stories – we're helping families build lasting relationships 
+                with God and each other through shared learning experiences.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Impact Section */}
+      <section className="py-16 px-4 bg-white">
+        <div className="max-w-6xl mx-auto text-center">
+          <h2 className="text-4xl font-bold text-gray-800 mb-12">Our Impact</h2>
+          <div className="grid md:grid-cols-4 gap-8">
+            <div className="p-6">
+              <div className="text-4xl font-bold text-blue-500 mb-2">10K+</div>
+              <div className="text-gray-600">Families Served</div>
+            </div>
+            <div className="p-6">
+              <div className="text-4xl font-bold text-purple-500 mb-2">50+</div>
+              <div className="text-gray-600">Bible Stories Interactive</div>
+            </div>
+            <div className="p-6">
+              <div className="text-4xl font-bold text-cyan-500 mb-2">25+</div>
+              <div className="text-gray-600">Countries Reached</div>
+            </div>
+            <div className="p-6">
+              <div className="text-4xl font-bold text-green-500 mb-2">98%</div>
+              <div className="text-gray-600">Parent Satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <Footer />
     </div>
   );
