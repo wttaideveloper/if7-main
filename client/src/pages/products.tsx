@@ -21,7 +21,7 @@ export default function Products() {
         </div>
         
         {/* Character Animations */}
-        <div className="absolute top-16 left-4 md:left-8 w-18 h-18 md:w-24 md:h-24">
+        <div className="absolute top-16 left-2 md:left-8 w-12 h-12 md:w-24 md:h-24">
           <img 
             src={boyWithVr}
             alt="Boy with VR"
@@ -29,7 +29,7 @@ export default function Products() {
             style={{animationDelay: '0.6s', animationDuration: '3s'}}
           />
         </div>
-        <div className="absolute top-20 right-4 md:right-8 w-18 h-18 md:w-24 md:h-24">
+        <div className="absolute top-20 right-2 md:right-8 w-12 h-12 md:w-24 md:h-24">
           <img 
             src={girlWithHeadphones}
             alt="Girl with Headphones"
@@ -37,7 +37,7 @@ export default function Products() {
             style={{animation: 'sway 4s ease-in-out infinite', animationDelay: '1.3s'}}
           />
         </div>
-        <div className="absolute bottom-0 right-1/3 w-20 h-20 md:w-28 md:h-28">
+        <div className="absolute bottom-0 right-1/3 w-16 h-16 md:w-28 md:h-28">
           <img 
             src={elohimLion}
             alt="Elohim Lion"

@@ -92,7 +92,7 @@ export default function Blog() {
         </div>
         
         {/* Character Animations */}
-        <div className="absolute top-16 left-4 md:left-8 w-18 h-18 md:w-24 md:h-24">
+        <div className="absolute top-16 left-2 md:left-8 w-12 h-12 md:w-24 md:h-24">
           <img 
             src={boyWithVr}
             alt="Boy with VR"
@@ -100,7 +100,7 @@ export default function Blog() {
             style={{animationDelay: '0.8s', animationDuration: '3s'}}
           />
         </div>
-        <div className="absolute top-20 right-4 md:right-8 w-18 h-18 md:w-24 md:h-24">
+        <div className="absolute top-20 right-2 md:right-8 w-12 h-12 md:w-24 md:h-24">
           <img 
             src={girlWithHeadphones}
             alt="Girl with Headphones"
@@ -168,7 +168,7 @@ export default function Blog() {
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-800 mb-8 md:mb-12 text-center">Recent Articles</h2>
           
           {/* Elohim Lion Animation */}
-          <div className="absolute bottom-8 right-[-2%] md:right-[-8%] w-32 h-32 md:w-40 md:h-40">
+          <div className="absolute bottom-8 right-[-5%] md:right-[-8%] w-20 h-20 md:w-40 md:h-40">
             <img 
               src={elohimLion}
               alt="Elohim Lion"
