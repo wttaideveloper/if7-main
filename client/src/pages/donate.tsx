@@ -86,13 +86,7 @@ export default function Donate() {
           <div className="bg-gradient-to-r from-gray-50 to-white rounded-3xl p-8 shadow-xl text-center">
             <h3 className="text-2xl font-bold text-gray-800 mb-4">Prefer One-Time Giving?</h3>
             <p className="text-gray-600 mb-6">Make a single contribution to support our mission</p>
-            <div className="grid md:grid-cols-4 gap-4 mb-6">
-              <Button variant="outline" className="border-2 border-purple-300 text-purple-600 hover:bg-purple-50 py-3 rounded-full">
-                $100
-              </Button>
-              <Button variant="outline" className="border-2 border-purple-300 text-purple-600 hover:bg-purple-50 py-3 rounded-full">
-                $250
-              </Button>
+            <div className="grid md:grid-cols-2 gap-4 mb-6">
               <Button variant="outline" className="border-2 border-purple-300 text-purple-600 hover:bg-purple-50 py-3 rounded-full">
                 $1500
               </Button>
