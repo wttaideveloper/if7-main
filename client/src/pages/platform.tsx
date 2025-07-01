@@ -111,7 +111,7 @@ export default function Platform() {
               { title: "David and Goliath", description: "Discover courage and faith through David's incredible story", color: "from-purple-500 to-pink-500" },
               { title: "The Good Samaritan", description: "Learn about kindness and helping others in need", color: "from-green-500 to-blue-500" },
               { title: "Moses and the Red Sea", description: "Experience God's power and deliverance", color: "from-red-500 to-orange-500" },
-              { title: "The Prodigal Son", description: "Understand forgiveness and God's endless love", color: "from-yellow-500 to-red-500" },
+              { title: "Daniel in the Lion's Den", description: "Learn about faith and God's protection in difficult times", color: "from-yellow-500 to-red-500" },
               { title: "Jesus Feeds 5000", description: "Witness miracles and learn about sharing", color: "from-indigo-500 to-purple-500" }
             ].map((story, index) => (
               <div key={index} className="bg-white rounded-3xl p-6 shadow-xl border-2 border-gray-100 hover:scale-105 transition-transform duration-300">
