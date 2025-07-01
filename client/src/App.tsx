@@ -17,6 +17,13 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/about" component={About} />
+      <Route path="/platform" component={Platform} />
+      <Route path="/approach" component={Approach} />
+      <Route path="/features" component={Features} />
+      <Route path="/products" component={Products} />
+      <Route path="/blog" component={Blog} />
+      <Route path="/donate" component={Donate} />
       <Route component={NotFound} />
     </Switch>
   );
