@@ -164,55 +164,7 @@ export default function Features() {
         </div>
       </section>
 
-      {/* Age-Appropriate Content */}
-      <section className="py-16 px-4 bg-gradient-to-br from-purple-100 to-blue-100">
-        <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-3xl font-bold text-gray-800 mb-12">Content for Every Age</h2>
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-white rounded-3xl p-8 shadow-xl">
-              <div className="w-20 h-20 bg-gradient-to-r from-green-400 to-blue-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Heart className="w-10 h-10 text-white" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-800 mb-4">Ages 3-6</h3>
-              <p className="text-gray-600">Simple stories with bright colors, basic concepts, and gentle characters that introduce God's love.</p>
-              <ul className="mt-4 text-sm text-gray-600 space-y-2">
-                <li>• Simple tap interactions</li>
-                <li>• Bright, colorful animations</li>
-                <li>• Short attention spans considered</li>
-                <li>• Basic moral lessons</li>
-              </ul>
-            </div>
-            
-            <div className="bg-white rounded-3xl p-8 shadow-xl">
-              <div className="w-20 h-20 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Sparkles className="w-10 h-10 text-white" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-800 mb-4">Ages 7-11</h3>
-              <p className="text-gray-600">Interactive adventures with puzzles, choices, and deeper exploration of biblical characters and lessons.</p>
-              <ul className="mt-4 text-sm text-gray-600 space-y-2">
-                <li>• Interactive decision making</li>
-                <li>• Character development</li>
-                <li>• Educational mini-games</li>
-                <li>• Discussion prompts</li>
-              </ul>
-            </div>
-            
-            <div className="bg-white rounded-3xl p-8 shadow-xl">
-              <div className="w-20 h-20 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <BookOpen className="w-10 h-10 text-white" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-800 mb-4">Ages 12+</h3>
-              <p className="text-gray-600">Complex narratives with real-world applications, leadership lessons, and preparation for adult faith.</p>
-              <ul className="mt-4 text-sm text-gray-600 space-y-2">
-                <li>• Complex moral scenarios</li>
-                <li>• Real-world applications</li>
-                <li>• Leadership development</li>
-                <li>• Faith and culture topics</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
+
 
       {/* Call to Action */}
       <section className="py-16 px-4 bg-white">
