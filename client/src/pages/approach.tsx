@@ -2,6 +2,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Lightbulb, Heart, Target, Users, Brain, Shield, Gamepad2, BookOpen, PlayCircle, CheckCircle } from "lucide-react";
+import boyWithVr from "@assets/BOY 1_1751177312599.png";
+import girlWithHeadphones from "@assets/GIRL_1751177312601.png";
+import elohimLion from "@assets/LION 1_1751181047999.png";
 
 export default function Approach() {
   const methodologySteps = [
@@ -62,7 +65,7 @@ export default function Approach() {
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50">
       <Header />
       
-      <section className="pt-24 pb-16 px-4">
+      <section className="pt-24 pb-16 px-4 relative overflow-hidden">
         <div className="max-w-6xl mx-auto text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-gray-800 mb-6 font-serif">
             Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Approach</span>
@@ -70,6 +73,24 @@ export default function Approach() {
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             We believe learning should be joyful, interactive, and meaningful for every family member. Our methodology combines proven educational theories with innovative technology.
           </p>
+        </div>
+        
+        {/* Character Animations */}
+        <div className="absolute top-16 left-4 md:left-8 w-20 h-20 md:w-28 md:h-28">
+          <img 
+            src={boyWithVr}
+            alt="Boy with VR"
+            className="w-full h-full object-contain animate-bounce"
+            style={{animationDelay: '0.5s', animationDuration: '3s'}}
+          />
+        </div>
+        <div className="absolute top-20 right-4 md:right-8 w-20 h-20 md:w-28 md:h-28">
+          <img 
+            src={girlWithHeadphones}
+            alt="Girl with Headphones"
+            className="w-full h-full object-contain"
+            style={{animation: 'sway 4s ease-in-out infinite', animationDelay: '1s'}}
+          />
         </div>
       </section>
 
