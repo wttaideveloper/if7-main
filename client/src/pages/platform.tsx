@@ -109,7 +109,7 @@ export default function Platform() {
             {[
               { title: "Noah's Ark", description: "Join Noah and learn about obedience and God's protection", color: "from-blue-500 to-cyan-500" },
               { title: "David and Goliath", description: "Discover courage and faith through David's incredible story", color: "from-purple-500 to-pink-500" },
-              { title: "The Good Samaritan", description: "Learn about kindness and helping others in need", color: "from-green-500 to-blue-500" },
+              { title: "Jonah and the Whale", description: "Discover obedience and God's second chances", color: "from-green-500 to-blue-500" },
               { title: "Moses and the Red Sea", description: "Experience God's power and deliverance", color: "from-red-500 to-orange-500" },
               { title: "Daniel in the Lion's Den", description: "Learn about faith and God's protection in difficult times", color: "from-yellow-500 to-red-500" },
               { title: "Jesus Feeds 5000", description: "Witness miracles and learn about sharing", color: "from-indigo-500 to-purple-500" }
