@@ -16,7 +16,7 @@ export default function About() {
         <div className="max-w-6xl mx-auto text-center px-4">
           <div className="relative">
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4 md:mb-6 font-serif leading-tight">
-              About <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">IFS7 White</span>
+              About <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">IFS7</span>
             </h1>
             <div className="absolute -top-4 -right-4 w-12 h-12 bg-yellow-300 rounded-full animate-bounce opacity-60"></div>
             <div className="absolute -bottom-2 -left-8 w-8 h-8 bg-pink-300 rounded-full animate-pulse opacity-40"></div>
@@ -153,7 +153,7 @@ export default function About() {
             <div className="bg-white rounded-3xl p-8 shadow-xl">
               <h3 className="text-2xl font-bold text-gray-800 mb-4">The Beginning</h3>
               <p className="text-gray-600 text-lg leading-relaxed mb-4">
-                IFS7 White was born from a simple observation: children today learn differently than previous generations. 
+                IFS7 was born from a simple observation: children today learn differently than previous generations. 
                 They're digital natives who expect interactive, engaging content that captures their imagination.
               </p>
               <p className="text-gray-600 text-lg leading-relaxed">

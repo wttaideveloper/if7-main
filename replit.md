@@ -1,8 +1,8 @@
-# IFS7 White - Interactive Faith Solutions
+# IFS7 - Interactive Faith Solutions
 
 ## Overview
 
-IFS7 White is a React-based web application for Interactive Faith Solutions (IFS), a faith-inspired educational technology company. The application serves as a landing page showcasing their flagship platform IBLU (Interactive Bible Learning University) and promotes their mission of transforming how individuals and families engage with Scripture through innovative technology.
+IFS7 is a React-based web application for Interactive Faith Solutions (IFS), a faith-inspired educational technology company. The application serves as a landing page showcasing their flagship platform IBLU (Interactive Bible Learning University) and promotes their mission of transforming how individuals and families engage with Scripture through innovative technology.
 
 ## System Architecture
 
