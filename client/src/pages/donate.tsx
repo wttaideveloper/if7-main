@@ -158,7 +158,7 @@ export default function Donate() {
                 $250
               </Button>
               <Button variant="outline" className="border-2 border-purple-300 text-purple-600 hover:bg-purple-50 py-3 rounded-full">
-                $500
+                $1500
               </Button>
               <Button className="bg-gradient-to-r from-purple-500 to-blue-500 hover:from-purple-600 hover:to-blue-600 text-white py-3 rounded-full">
                 Custom Amount
