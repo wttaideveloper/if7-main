@@ -50,7 +50,7 @@ export default function FeaturedPlatform() {
             FEATURED PLATFORM: <span className="text-yellow-300 text-shadow-lg">IBLU</span>
           </h2>
           <p className="text-xl md:text-2xl text-cyan-100 max-w-4xl mx-auto leading-relaxed font-bold">
-            Interactive Bible Learning University (IBLU) is our flagship cross-platform experience.
+            Interactive Bible Learning University — a groundbreaking virtual platform developed to be fun, convenient, and fruitful for people of all ages. Children exploring first Bible stories, adults deepening theological understanding.
           </p>
         </div>
         

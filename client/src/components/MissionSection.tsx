@@ -38,7 +38,7 @@ export default function MissionSection() {
             WHAT WE DO: <span className="text-transparent bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text">The IFS Mission</span>
           </h2>
           <p className="text-lg text-gray-700 max-w-4xl mx-auto leading-relaxed mb-8 font-medium">
-            Interactive Faith Solutions (IFS) is a faith-inspired educational technology company committed to transforming how individuals and families engage with Scripture through fun and engaging technology!
+            Interactive Faith Solutions LLC (IFS) is a faith-motivated educational technology company dedicated to revolutionizing how people and families interact with Scripture through immersive, interactive, and customized learning experiences based on biblical truth.
           </p>
         </div>
         
