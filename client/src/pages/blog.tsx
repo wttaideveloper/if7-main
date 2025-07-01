@@ -172,9 +172,9 @@ export default function Blog() {
               style={{animation: 'jump 3.5s ease-in-out infinite', animationDelay: '2.5s'}}
             />
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {blogPosts.map((post) => (
-              <article key={post.id} className="bg-white rounded-3xl p-6 shadow-xl border-2 border-blue-100 hover:scale-105 transition-transform duration-300">
+              <article key={post.id} className="bg-white rounded-3xl p-4 md:p-6 shadow-xl border-2 border-blue-100 hover:scale-105 transition-transform duration-300">
                 <div className="flex items-center text-sm text-gray-500 mb-4">
                   <span className="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-xs mr-3">{post.category}</span>
                   <span>{post.readTime}</span>
