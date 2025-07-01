@@ -54,18 +54,19 @@ export default function Donate() {
           <div className="bg-gradient-to-r from-purple-100 to-blue-100 rounded-3xl p-8 shadow-xl mb-12">
             <div className="grid lg:grid-cols-2 gap-8 items-center">
               <div>
-                <h2 className="text-3xl font-bold text-gray-800 mb-6">Transforming Lives Through Technology</h2>
+                <h2 className="text-3xl font-bold text-gray-800 mb-6">Supporting God's Work Through Technology</h2>
                 <p className="text-gray-700 text-lg leading-relaxed mb-6">
-                  "Our family discovered IBLU during a difficult time. The interactive stories helped our children 
-                  not only learn about faith but find comfort and hope. Now they ask to do 'Bible time' every day!"
+                  "When I give to IFS, I'm not just supporting a tech company - I'm investing in God's kingdom. 
+                  Every dollar helps spread His word through innovative technology that reaches families worldwide. 
+                  This is kingdom work in the digital age."
                 </p>
                 <div className="flex items-center">
                   <div className="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center mr-4">
-                    <span className="text-white font-bold">SM</span>
+                    <span className="text-white font-bold">PK</span>
                   </div>
                   <div>
-                    <p className="font-bold text-gray-800">Sarah Mitchell</p>
-                    <p className="text-gray-600">Mother of two, California</p>
+                    <p className="font-bold text-gray-800">Pastor Kevin</p>
+                    <p className="text-gray-600">Kingdom Supporter</p>
                   </div>
                 </div>
               </div>
