@@ -1,7 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
-import { Heart, Users, BookOpen, Sparkles } from "lucide-react";
+import { Heart, Users, BookOpen, Sparkles, Globe, Target } from "lucide-react";
 import boyWithVr from "@assets/BOY 1_1751177312599.png";
 import girlWithHeadphones from "@assets/GIRL_1751177312601.png";
 import elohimLion from "@assets/LION 1_1751181047999.png";
@@ -22,8 +22,8 @@ export default function About() {
             <div className="absolute -bottom-2 -left-8 w-8 h-8 bg-pink-300 rounded-full animate-pulse opacity-40"></div>
           </div>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-2">
-            We're transforming how families connect with Scripture through innovative technology, 
-            creating joyful learning experiences that bring faith to life for everyone.
+            Interactive Faith Solutions LLC (IFS) is a faith-motivated educational technology company 
+            dedicated to revolutionizing how people and families interact with Scripture.
           </p>
         </div>
       </section>
@@ -39,22 +39,28 @@ export default function About() {
                   <h2 className="text-3xl font-bold text-gray-800">Our Mission</h2>
                 </div>
                 <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                  Interactive Faith Solutions (IFS) is dedicated to revolutionizing biblical education 
-                  through cutting-edge technology. We believe that learning about faith should be 
-                  engaging, interactive, and accessible to every family.
+                  We want to transform Bible learning by using innovative, Christ-focused technology which makes 
+                  Scripture interesting, accessible, and life-changing for all generations.
                 </p>
-                <div className="space-y-4">
-                  <div className="flex items-center">
-                    <BookOpen className="w-6 h-6 text-blue-500 mr-3" />
-                    <span className="text-gray-700">Interactive Bible Learning</span>
-                  </div>
-                  <div className="flex items-center">
-                    <Users className="w-6 h-6 text-purple-500 mr-3" />
-                    <span className="text-gray-700">Family-Centered Approach</span>
-                  </div>
-                  <div className="flex items-center">
-                    <Sparkles className="w-6 h-6 text-cyan-500 mr-3" />
-                    <span className="text-gray-700">Innovative Technology</span>
+                <div className="space-y-3 text-gray-700">
+                  <p className="font-semibold">We are committed to:</p>
+                  <div className="space-y-2 ml-4">
+                    <div className="flex items-start">
+                      <BookOpen className="w-5 h-5 text-blue-500 mr-3 mt-1 flex-shrink-0" />
+                      <span>Developing interactive Bible learning tools that combine animation, gamification, and adaptive technology</span>
+                    </div>
+                    <div className="flex items-start">
+                      <Users className="w-5 h-5 text-purple-500 mr-3 mt-1 flex-shrink-0" />
+                      <span>Creating customizable learning experiences for users from early childhood to old age</span>
+                    </div>
+                    <div className="flex items-start">
+                      <Sparkles className="w-5 h-5 text-cyan-500 mr-3 mt-1 flex-shrink-0" />
+                      <span>Equipping families, churches, and schools with community-driven educational solutions</span>
+                    </div>
+                    <div className="flex items-start">
+                      <Heart className="w-5 h-5 text-red-500 mr-3 mt-1 flex-shrink-0" />
+                      <span>Building a worldwide community of disciples who study, share, and live out God's Word</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -72,11 +78,15 @@ export default function About() {
 
             <div className="relative">
               <div className="bg-gradient-to-br from-blue-100 to-purple-100 rounded-3xl p-8 shadow-xl">
-                <h3 className="text-2xl font-bold text-gray-800 mb-6">Why We Started</h3>
+                <h3 className="text-2xl font-bold text-gray-800 mb-6">Our Vision</h3>
                 <p className="text-gray-700 text-lg leading-relaxed mb-6">
-                  We recognized that traditional methods of biblical education weren't keeping 
-                  pace with how children learn today. Our founders envisioned a platform that 
-                  would make Scripture come alive through animation, gamification, and AI.
+                  To ignite a global movement of spiritually grounded, Bible-literate individuals and families 
+                  by transforming how Scripture is learned, lived, and shared—through technology, creativity, and community.
+                </p>
+                <p className="text-gray-700 text-base leading-relaxed mb-6">
+                  We see a world where all people, from all generations, have available interactive and motivating 
+                  biblical learning that enriches their relationship with God and enables them to live out the gospel 
+                  with conviction and intention.
                 </p>
                 <Button className="bg-gradient-to-r from-purple-500 to-blue-500 hover:from-purple-600 hover:to-blue-600 text-white px-8 py-3 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
                   Learn More About IBLU
@@ -110,30 +120,54 @@ export default function About() {
       {/* Values Section */}
       <section className="py-12 md:py-16 px-4 bg-white">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center text-gray-800 mb-8 md:mb-12">Our Values</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center text-gray-800 mb-8 md:mb-12">Our Core Values</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             <div className="text-center p-6 md:p-8 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-3xl shadow-lg border-2 border-blue-100 hover:scale-105 transition-transform duration-300">
               <div className="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
                 <BookOpen className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-gray-800 mb-3">Faith-Centered</h3>
-              <p className="text-gray-600">Everything we create is rooted in biblical truth and designed to strengthen faith.</p>
+              <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-3">Christ-Centered Innovation</h3>
+              <p className="text-gray-600 text-sm md:text-base">True innovation begins with Christ at the center. Every feature is guided by biblical principles.</p>
             </div>
             
-            <div className="text-center p-8 bg-gradient-to-br from-purple-50 to-pink-50 rounded-3xl shadow-lg border-2 border-purple-100 hover:scale-105 transition-transform duration-300">
+            <div className="text-center p-6 md:p-8 bg-gradient-to-br from-purple-50 to-pink-50 rounded-3xl shadow-lg border-2 border-purple-100 hover:scale-105 transition-transform duration-300">
               <div className="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Heart className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-3">Biblical Integrity</h3>
+              <p className="text-gray-600 text-sm md:text-base">We honor the Bible as the infallible Word of God. All content is theologically sound and spiritually uplifting.</p>
+            </div>
+            
+            <div className="text-center p-6 md:p-8 bg-gradient-to-br from-cyan-50 to-green-50 rounded-3xl shadow-lg border-2 border-cyan-100 hover:scale-105 transition-transform duration-300">
+              <div className="w-16 h-16 bg-cyan-500 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Users className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-gray-800 mb-3">Family First</h3>
-              <p className="text-gray-600">We believe families learn best together, creating shared experiences and memories.</p>
+              <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-3">Family & Community Empowerment</h3>
+              <p className="text-gray-600 text-sm md:text-base">Building strong spiritual communities through meaningful connection and collective growth.</p>
             </div>
             
-            <div className="text-center p-8 bg-gradient-to-br from-cyan-50 to-green-50 rounded-3xl shadow-lg border-2 border-cyan-100 hover:scale-105 transition-transform duration-300">
-              <div className="w-16 h-16 bg-cyan-500 rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="text-center p-6 md:p-8 bg-gradient-to-br from-yellow-50 to-orange-50 rounded-3xl shadow-lg border-2 border-yellow-100 hover:scale-105 transition-transform duration-300">
+              <div className="w-16 h-16 bg-yellow-500 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Sparkles className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-gray-800 mb-3">Innovation</h3>
-              <p className="text-gray-600">We harness the latest technology to make learning engaging and accessible.</p>
+              <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-3">Excellence in Education</h3>
+              <p className="text-gray-600 text-sm md:text-base">Highest standards of educational quality ensuring users are engaged, challenged, and spiritually enriched.</p>
+            </div>
+            
+            <div className="text-center p-6 md:p-8 bg-gradient-to-br from-green-50 to-teal-50 rounded-3xl shadow-lg border-2 border-green-100 hover:scale-105 transition-transform duration-300">
+              <div className="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Globe className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-3">Accessibility for All</h3>
+              <p className="text-gray-600 text-sm md:text-base">From toddlers to seniors, beginners to scholars—we design for everyone across all devices and languages.</p>
+            </div>
+            
+            <div className="text-center p-6 md:p-8 bg-gradient-to-br from-red-50 to-pink-50 rounded-3xl shadow-lg border-2 border-red-100 hover:scale-105 transition-transform duration-300">
+              <div className="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Target className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-3">Global Mission Focus</h3>
+              <p className="text-gray-600 text-sm md:text-base">Part of the Great Commission—evangelizing, discipling, and inspiring individuals worldwide to walk with God.</p>
             </div>
           </div>
         </div>
@@ -145,7 +179,7 @@ export default function About() {
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-gray-800 mb-6">Our Story</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Founded by passionate educators and technology innovators who saw the need for engaging biblical education
+              Founded by Pastor Samuel Kalappa, IFS is where innovation meets inspiration.
             </p>
           </div>
           
@@ -153,12 +187,13 @@ export default function About() {
             <div className="bg-white rounded-3xl p-8 shadow-xl">
               <h3 className="text-2xl font-bold text-gray-800 mb-4">The Beginning</h3>
               <p className="text-gray-600 text-lg leading-relaxed mb-4">
-                IFS7 was born from a simple observation: children today learn differently than previous generations. 
-                They're digital natives who expect interactive, engaging content that captures their imagination.
+                Core to IFS is IBLU — Interactive Bible Learning University — a groundbreaking virtual platform 
+                developed to be fun, convenient, and fruitful for people of all ages.
               </p>
               <p className="text-gray-600 text-lg leading-relaxed">
-                Our founders, combining decades of experience in education and technology, set out to create a platform 
-                that would make Scripture as engaging as their favorite games and shows.
+                We think that all people should have a vibrant and significant relationship with God. 
+                That is why our team has brought together the very best in learning design, animation, 
+                and artificial intelligence technology to produce content that touches the heart while informing the brain.
               </p>
             </div>
             
