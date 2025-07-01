@@ -78,11 +78,11 @@ export default function Features() {
       <Header />
       
       <section className="pt-24 pb-16 px-4 relative overflow-hidden">
-        <div className="max-w-6xl mx-auto text-center">
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-800 mb-6 font-serif">
+        <div className="max-w-6xl mx-auto text-center px-4">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4 md:mb-6 font-serif leading-tight">
             Amazing <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Features</span>
           </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-2">
             Discover all the wonderful ways IBLU makes learning about faith fun and engaging for the whole family.
           </p>
         </div>
@@ -107,24 +107,24 @@ export default function Features() {
       </section>
 
       {/* Core Features */}
-      <section className="py-16 px-4">
+      <section className="py-12 md:py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-center text-gray-800 mb-12">Core Features</h2>
-          <div className="grid lg:grid-cols-2 gap-8">
+          <h2 className="text-2xl sm:text-3xl font-bold text-center text-gray-800 mb-8 md:mb-12">Core Features</h2>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8">
             {coreFeatures.map((feature, index) => (
-              <div key={index} className="bg-white rounded-3xl p-8 shadow-xl hover:scale-105 transition-transform duration-300">
-                <div className="flex items-start space-x-4">
-                  <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl flex items-center justify-center flex-shrink-0">
+              <div key={index} className="bg-white rounded-3xl p-6 md:p-8 shadow-xl hover:scale-105 transition-transform duration-300">
+                <div className="flex flex-col sm:flex-row sm:items-start space-y-4 sm:space-y-0 sm:space-x-4">
+                  <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl flex items-center justify-center flex-shrink-0 mx-auto sm:mx-0">
                     <feature.icon className="w-8 h-8 text-white" />
                   </div>
-                  <div className="flex-1">
-                    <h3 className="text-xl font-bold text-gray-800 mb-3">{feature.title}</h3>
-                    <p className="text-gray-600 mb-4">{feature.description}</p>
+                  <div className="flex-1 text-center sm:text-left">
+                    <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-3">{feature.title}</h3>
+                    <p className="text-gray-600 mb-4 text-sm md:text-base">{feature.description}</p>
                     <ul className="space-y-2">
                       {feature.details.map((detail, idx) => (
-                        <li key={idx} className="flex items-center text-sm text-gray-600">
-                          <div className="w-2 h-2 bg-blue-500 rounded-full mr-3"></div>
-                          {detail}
+                        <li key={idx} className="flex items-center text-xs md:text-sm text-gray-600 justify-center sm:justify-start">
+                          <div className="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></div>
+                          <span className="text-left">{detail}</span>
                         </li>
                       ))}
                     </ul>
@@ -137,9 +137,9 @@ export default function Features() {
       </section>
 
       {/* Advanced Features */}
-      <section className="py-16 px-4 bg-white relative overflow-hidden">
+      <section className="py-12 md:py-16 px-4 bg-white relative overflow-hidden">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-center text-gray-800 mb-12">Advanced Technology</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold text-center text-gray-800 mb-8 md:mb-12">Advanced Technology</h2>
           
           {/* Elohim Lion Animation */}
           <div className="absolute bottom-8 right-[-2%] md:right-[-8%] w-32 h-32 md:w-40 md:h-40">
@@ -150,9 +150,9 @@ export default function Features() {
               style={{animation: 'jump 2.5s ease-in-out infinite', animationDelay: '2s'}}
             />
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {advancedFeatures.map((feature, index) => (
-              <div key={index} className="bg-gradient-to-br from-gray-50 to-white rounded-3xl p-6 shadow-xl text-center hover:scale-105 transition-transform duration-300">
+              <div key={index} className="bg-gradient-to-br from-gray-50 to-white rounded-3xl p-4 md:p-6 shadow-xl text-center hover:scale-105 transition-transform duration-300">
                 <div className={`w-16 h-16 bg-gradient-to-r ${feature.color} rounded-full flex items-center justify-center mx-auto mb-4`}>
                   <feature.icon className="w-8 h-8 text-white" />
                 </div>

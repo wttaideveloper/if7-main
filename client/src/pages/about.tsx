@@ -13,15 +13,15 @@ export default function About() {
       
       {/* Hero Section */}
       <section className="pt-24 pb-16 px-4">
-        <div className="max-w-6xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center px-4">
           <div className="relative">
-            <h1 className="text-4xl md:text-6xl font-bold text-gray-800 mb-6 font-serif">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4 md:mb-6 font-serif leading-tight">
               About <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">IFS7 White</span>
             </h1>
             <div className="absolute -top-4 -right-4 w-12 h-12 bg-yellow-300 rounded-full animate-bounce opacity-60"></div>
             <div className="absolute -bottom-2 -left-8 w-8 h-8 bg-pink-300 rounded-full animate-pulse opacity-40"></div>
           </div>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-2">
             We're transforming how families connect with Scripture through innovative technology, 
             creating joyful learning experiences that bring faith to life for everyone.
           </p>
