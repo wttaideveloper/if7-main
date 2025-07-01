@@ -212,30 +212,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Impact Section */}
-      <section className="py-16 px-4 bg-white">
-        <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-4xl font-bold text-gray-800 mb-12">Our Impact</h2>
-          <div className="grid md:grid-cols-4 gap-8">
-            <div className="p-6">
-              <div className="text-4xl font-bold text-blue-500 mb-2">10K+</div>
-              <div className="text-gray-600">Families Served</div>
-            </div>
-            <div className="p-6">
-              <div className="text-4xl font-bold text-purple-500 mb-2">50+</div>
-              <div className="text-gray-600">Bible Stories Interactive</div>
-            </div>
-            <div className="p-6">
-              <div className="text-4xl font-bold text-cyan-500 mb-2">25+</div>
-              <div className="text-gray-600">Countries Reached</div>
-            </div>
-            <div className="p-6">
-              <div className="text-4xl font-bold text-green-500 mb-2">98%</div>
-              <div className="text-gray-600">Parent Satisfaction</div>
-            </div>
-          </div>
-        </div>
-      </section>
+
 
       <Footer />
     </div>
