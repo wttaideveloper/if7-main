@@ -139,9 +139,19 @@ export default function Approach() {
       </section>
 
       {/* Methodology */}
-      <section className="py-16 px-4 bg-white">
+      <section className="py-16 px-4 bg-white relative overflow-hidden">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-center text-gray-800 mb-12">Our Learning Methodology</h2>
+          
+          {/* Elohim Lion Animation */}
+          <div className="absolute bottom-8 right-[-2%] md:right-[-8%] w-36 h-36 md:w-44 md:h-44">
+            <img 
+              src={elohimLion}
+              alt="Elohim Lion"
+              className="w-full h-full object-contain"
+              style={{animation: 'jump 3s ease-in-out infinite', animationDelay: '2s'}}
+            />
+          </div>
           <div className="space-y-12">
             {methodologySteps.map((step, index) => (
               <div key={index} className={`grid lg:grid-cols-2 gap-8 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>

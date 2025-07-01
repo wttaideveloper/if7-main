@@ -2,6 +2,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Heart, Users, BookOpen, Globe } from "lucide-react";
+import boyWithVr from "@assets/BOY 1_1751177312599.png";
+import girlWithHeadphones from "@assets/GIRL_1751177312601.png";
+import elohimLion from "@assets/LION 1_1751181047999.png";
 
 export default function Donate() {
   return (

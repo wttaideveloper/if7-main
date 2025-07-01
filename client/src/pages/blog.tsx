@@ -2,6 +2,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Calendar, User, ArrowRight } from "lucide-react";
+import boyWithVr from "@assets/BOY 1_1751177312599.png";
+import girlWithHeadphones from "@assets/GIRL_1751177312601.png";
+import elohimLion from "@assets/LION 1_1751181047999.png";
 
 export default function Blog() {
   const featuredPost = {
@@ -78,7 +81,7 @@ export default function Blog() {
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50">
       <Header />
       
-      <section className="pt-24 pb-16 px-4">
+      <section className="pt-24 pb-16 px-4 relative overflow-hidden">
         <div className="max-w-6xl mx-auto text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-gray-800 mb-6 font-serif">
             Faith & <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Learning</span> Blog
@@ -86,6 +89,24 @@ export default function Blog() {
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Insights, stories, and tips for bringing faith-based learning to life in your family.
           </p>
+        </div>
+        
+        {/* Character Animations */}
+        <div className="absolute top-16 left-4 md:left-8 w-18 h-18 md:w-24 md:h-24">
+          <img 
+            src={boyWithVr}
+            alt="Boy with VR"
+            className="w-full h-full object-contain animate-bounce"
+            style={{animationDelay: '0.8s', animationDuration: '3s'}}
+          />
+        </div>
+        <div className="absolute top-20 right-4 md:right-8 w-18 h-18 md:w-24 md:h-24">
+          <img 
+            src={girlWithHeadphones}
+            alt="Girl with Headphones"
+            className="w-full h-full object-contain"
+            style={{animation: 'sway 4s ease-in-out infinite', animationDelay: '1.2s'}}
+          />
         </div>
       </section>
 
@@ -138,9 +159,19 @@ export default function Blog() {
       </section>
 
       {/* Recent Posts */}
-      <section className="py-16 px-4">
+      <section className="py-16 px-4 relative overflow-hidden">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-gray-800 mb-12 text-center">Recent Articles</h2>
+          
+          {/* Elohim Lion Animation */}
+          <div className="absolute bottom-8 right-[-2%] md:right-[-8%] w-32 h-32 md:w-40 md:h-40">
+            <img 
+              src={elohimLion}
+              alt="Elohim Lion"
+              className="w-full h-full object-contain"
+              style={{animation: 'jump 3.5s ease-in-out infinite', animationDelay: '2.5s'}}
+            />
+          </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {blogPosts.map((post) => (
               <article key={post.id} className="bg-white rounded-3xl p-6 shadow-xl border-2 border-blue-100 hover:scale-105 transition-transform duration-300">
