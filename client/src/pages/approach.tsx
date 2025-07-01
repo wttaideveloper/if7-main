@@ -66,11 +66,11 @@ export default function Approach() {
       <Header />
       
       <section className="pt-24 pb-16 px-4 relative overflow-hidden">
-        <div className="max-w-6xl mx-auto text-center">
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-800 mb-6 font-serif">
+        <div className="max-w-6xl mx-auto text-center px-4">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4 md:mb-6 font-serif leading-tight">
             Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Approach</span>
           </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-2">
             We believe learning should be joyful, interactive, and meaningful for every family member. Our methodology combines proven educational theories with innovative technology.
           </p>
         </div>

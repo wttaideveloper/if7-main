@@ -11,11 +11,11 @@ export default function Products() {
       <Header />
       
       <section className="pt-24 pb-8 px-4 relative overflow-hidden">
-        <div className="max-w-6xl mx-auto text-center">
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-800 mb-6 font-serif">
+        <div className="max-w-6xl mx-auto text-center px-4">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4 md:mb-6 font-serif leading-tight">
             ELOHIM <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Products</span>
           </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-2">
             Show your faith with our exclusive ELOHIM merchandise featuring our beloved lion character.
           </p>
         </div>
