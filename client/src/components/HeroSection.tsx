@@ -10,8 +10,7 @@ export default function HeroSection() {
         backgroundImage: `url(${heroImage})`
       }}
     >
-      {/* Light overlay for text readability */}
-      <div className="absolute inset-0 bg-gradient-to-r from-white/80 via-white/60 to-white/40"></div>
+
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center min-h-screen pt-24">
