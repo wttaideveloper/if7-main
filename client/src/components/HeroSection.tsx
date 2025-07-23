@@ -4,22 +4,15 @@ import heroImage from "@assets/SLIDER new_1753189940886.png";
 
 export default function HeroSection() {
   return (
-    <section 
-      className="pt-0 pb-16 bg-cover bg-center bg-no-repeat relative min-h-screen"
-      style={{
-        backgroundImage: `url(${heroImage})`
-      }}
-    >
-      {/* Light overlay for text readability */}
-      <div className="absolute inset-0 bg-gradient-to-r from-white/80 via-white/60 to-white/40"></div>
-      
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="pt-0 pb-16 relative min-h-screen bg-gradient-to-br from-blue-50 to-purple-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center min-h-screen pt-24">
-          <div className="text-left w-full sm:w-3/4 md:w-2/3 lg:w-1/2 xl:w-2/5">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 leading-tight mb-4 font-serif" style={{textShadow: '2px 2px 4px rgba(255,255,255,0.8)'}}>
+          {/* Text Content - Left 55% */}
+          <div className="w-full lg:w-[55%] text-left pr-0 lg:pr-8">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 leading-tight mb-4 font-serif">
               Faith Meets Innovation. <span className="text-blue-600">Learning the Bible</span> Will Never Be the Same.
             </h1>
-            <p className="text-sm sm:text-base md:text-lg text-gray-700 mb-6 leading-relaxed" style={{textShadow: '1px 1px 2px rgba(255,255,255,0.8)'}}>
+            <p className="text-sm sm:text-base md:text-lg text-gray-700 mb-6 leading-relaxed">
               IBLU is a revolutionary digital Bible learning platform powered by animation, adaptive technology, and Christ-centered teaching—for every age and stage.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
@@ -37,6 +30,26 @@ export default function HeroSection() {
               </Button>
             </div>
           </div>
+
+          {/* Characters Image - Right 45% */}
+          <div className="hidden lg:block w-[45%] relative">
+            <div 
+              className="w-full h-[500px] bg-contain bg-center bg-no-repeat"
+              style={{
+                backgroundImage: `url(${heroImage})`
+              }}
+            />
+          </div>
+        </div>
+
+        {/* Mobile Characters Image */}
+        <div className="lg:hidden mt-8">
+          <div 
+            className="w-full h-[300px] bg-contain bg-center bg-no-repeat"
+            style={{
+              backgroundImage: `url(${heroImage})`
+            }}
+          />
         </div>
       </div>
     </section>
