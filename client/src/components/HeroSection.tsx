@@ -6,7 +6,7 @@ export default function HeroSection() {
   return (
     <section className="pt-0 pb-16 relative min-h-screen overflow-hidden">
       {/* Background Image */}
-      <div className="absolute inset-0 pr-4 md:pr-8">
+      <div className="absolute inset-0">
         <img 
           src={heroImage} 
           alt="IFS Family with Elohim Lion"
