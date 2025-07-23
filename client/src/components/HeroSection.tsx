@@ -6,11 +6,12 @@ export default function HeroSection() {
   return (
     <section className="pt-0 pb-16 relative min-h-screen overflow-hidden">
       {/* Background Image */}
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 bg-white">
         <img 
           src={heroImage} 
           alt="IFS Family with Elohim Lion"
-          className="w-full h-full object-cover object-left-center"
+          className="h-full object-contain object-left"
+          style={{ width: '85%' }}
         />
       </div>
       
