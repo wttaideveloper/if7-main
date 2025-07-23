@@ -10,7 +10,7 @@ export default function HeroSection() {
         <img 
           src={heroImage} 
           alt="IFS Family with Elohim Lion"
-          className="w-full h-full object-cover object-center"
+          className="w-full h-full object-cover object-left-center"
         />
       </div>
       
