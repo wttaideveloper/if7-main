@@ -4,13 +4,15 @@ import heroImage from "@assets/SLIDER new (1)_1753262508225.png";
 
 export default function HeroSection() {
   return (
-    <section 
-      className="pt-0 pb-16 bg-cover bg-center bg-no-repeat relative min-h-screen"
-      style={{
-        backgroundImage: `url(${heroImage})`
-      }}
-    >
-
+    <section className="pt-0 pb-16 relative min-h-screen overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0">
+        <img 
+          src={heroImage} 
+          alt="IFS Family with Elohim Lion"
+          className="w-full h-full object-cover object-center"
+        />
+      </div>
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center min-h-screen pt-24">
