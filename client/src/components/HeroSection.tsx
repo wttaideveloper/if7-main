@@ -34,9 +34,10 @@ export default function HeroSection() {
           {/* Characters Image - Right 45% */}
           <div className="hidden lg:block w-[45%] relative">
             <div 
-              className="w-full h-[500px] bg-contain bg-center bg-no-repeat"
+              className="w-full h-[500px] bg-contain bg-right bg-no-repeat"
               style={{
-                backgroundImage: `url(${heroImage})`
+                backgroundImage: `url(${heroImage})`,
+                backgroundPosition: 'right center'
               }}
             />
           </div>
@@ -45,9 +46,10 @@ export default function HeroSection() {
         {/* Mobile Characters Image */}
         <div className="lg:hidden mt-8">
           <div 
-            className="w-full h-[300px] bg-contain bg-center bg-no-repeat"
+            className="w-full h-[300px] bg-contain bg-right bg-no-repeat"
             style={{
-              backgroundImage: `url(${heroImage})`
+              backgroundImage: `url(${heroImage})`,
+              backgroundPosition: 'right center'
             }}
           />
         </div>
