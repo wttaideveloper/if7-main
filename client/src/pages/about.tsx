@@ -16,7 +16,7 @@ export default function About() {
         <div className="max-w-6xl mx-auto text-center px-4">
           <div className="relative">
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4 md:mb-6 font-serif leading-tight">
-              About <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">IFS7</span>
+              About <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">IFS7.com</span>
             </h1>
             <div className="absolute -top-4 -right-4 w-12 h-12 bg-yellow-300 rounded-full animate-bounce opacity-60"></div>
             <div className="absolute -bottom-2 -left-8 w-8 h-8 bg-pink-300 rounded-full animate-pulse opacity-40"></div>
