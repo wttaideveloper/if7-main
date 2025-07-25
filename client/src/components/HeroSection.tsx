@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Rocket, Sparkles } from "lucide-react";
-import heroImage from "@assets/SLIDER new-edted _1753266047037.png";
+import heroImage from "@assets/SLIDER new-edted 3_1753437784405.png";
 
 export default function HeroSection() {
   return (
