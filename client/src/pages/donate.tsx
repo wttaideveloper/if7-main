@@ -1,17 +1,26 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { Button } from "@/components/ui/button";
 import { Heart, Users, BookOpen, Globe } from "lucide-react";
 import boyWithVr from "@assets/BOY 1_1751177312599.png";
 import girlWithHeadphones from "@assets/GIRL_1751177312601.png";
 import elohimLion from "@assets/LION 1_1751181047999.png";
+//import Partnerwithus from "@/components/Partnerwithus";
+import Donationpart from "@/components/Donationpart";
+//import Donation from "@/components/Donation";
+
+
 
 export default function Donate() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50">
-      <Header />
-      
+
+            <Header />
+          
+
+          
+    {/*  <Donation/>*/}
       <section className="pt-24 pb-16 px-4 relative overflow-hidden">
+        <div>
         <div className="max-w-6xl mx-auto text-center px-4">
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4 md:mb-6 font-serif leading-tight">
             Support Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Mission</span>
@@ -20,7 +29,9 @@ export default function Donate() {
             Help us bring innovative faith-based learning to families around the world.
           </p>
         </div>
-        
+           <Donationpart />
+       {/*   <Partnerwithus/>*/}
+       
         {/* Character Animations */}
         <div className="absolute top-16 left-4 md:left-8 w-20 h-20 md:w-28 md:h-28">
           <img 
@@ -46,7 +57,11 @@ export default function Donate() {
             style={{animation: 'jump 2.8s ease-in-out infinite', animationDelay: '2.2s'}}
           />
         </div>
+
+  
+</div>
       </section>
+     
 
       {/* Impact Story */}
       <section className="py-16 px-4">
@@ -80,25 +95,7 @@ export default function Donate() {
         </div>
       </section>
 
-      {/* Donation Options */}
-      <section className="py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          {/* One-time Giving */}
-          <div className="bg-gradient-to-r from-gray-50 to-white rounded-3xl p-8 shadow-xl text-center">
-            <h3 className="text-2xl font-bold text-gray-800 mb-4">Prefer One-Time Giving?</h3>
-            <p className="text-gray-600 mb-6">Make a single contribution to support our mission</p>
-            <div className="grid md:grid-cols-2 gap-4 mb-6">
-              <Button variant="outline" className="border-2 border-purple-300 text-purple-600 hover:bg-purple-50 py-3 rounded-full">
-                $1500
-              </Button>
-              <Button className="bg-gradient-to-r from-purple-500 to-blue-500 hover:from-purple-600 hover:to-blue-600 text-white py-3 rounded-full">
-                Custom Amount
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
-
+     
       {/* Impact Areas */}
       <section className="py-16 px-4 bg-white">
         <div className="max-w-6xl mx-auto">
@@ -184,24 +181,10 @@ export default function Donate() {
       </section>
 
       {/* Call to Action */}
-      <section className="py-16 px-4 bg-white">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl font-bold text-gray-800 mb-6">Ready to Make a Difference?</h2>
-          <p className="text-xl text-gray-600 mb-8">
-            Join our community of supporters who are transforming how families engage with Scripture through technology.
-          </p>
-          <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <Button className="bg-gradient-to-r from-purple-500 to-blue-500 hover:from-purple-600 hover:to-blue-600 text-white px-8 py-4 rounded-full text-lg shadow-xl transform hover:scale-105 transition-all duration-300">
-              Start Monthly Giving
-            </Button>
-            <Button variant="outline" className="border-2 border-purple-500 text-purple-600 hover:bg-purple-50 px-8 py-4 rounded-full text-lg">
-              Learn More About Impact
-            </Button>
-          </div>
-        </div>
-      </section>
 
+  
       <Footer />
+  
     </div>
   );
 }

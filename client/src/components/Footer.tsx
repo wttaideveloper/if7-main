@@ -1,6 +1,6 @@
 import { Facebook, Twitter, Youtube, Instagram, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoImage from "@assets/lo1_1751018337327.png";
+import logoImage from "@assets/logo.png";
 
 export default function Footer() {
   return (

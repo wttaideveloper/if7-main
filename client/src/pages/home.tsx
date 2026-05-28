@@ -16,7 +16,7 @@ export default function Home() {
         <HeroSection />
         <MissionSection />
         <FeaturedPlatform />
-        <ProductsSection />
+        <ProductsSection showViewAllLink />
         <WhyItWorks />
         <Testimonials />
         <JoinMovement />

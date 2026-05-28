@@ -51,7 +51,7 @@ export default function JoinMovement() {
   ];
 
   return (
-    <section className="py-12 bg-gradient-to-br from-cyan-600 via-blue-700 to-indigo-800 relative overflow-hidden">
+    <section className="py-12 relative overflow-hidden">
       {/* Geometric background patterns */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-cyan-400 transform rotate-45 rounded-lg"></div>

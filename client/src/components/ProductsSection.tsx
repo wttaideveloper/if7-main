@@ -1,48 +1,13 @@
+import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ShoppingCart, Star } from "lucide-react";
-import elohimTshirtImage from "@assets/T-SHIRT_1751199294666.png";
-import elohimCapImage from "@assets/CAP_1751199294666.png";
-import elohimBottleImage from "@assets/BOTLLE_1751199294664.png";
+import { products } from "@/data/products";
 
-export default function ProductsSection() {
-  const products = [
-    {
-      id: 1,
-      name: "ELOHIM T-Shirt",
-      price: 24.99,
-      originalPrice: 29.99,
-      image: elohimTshirtImage,
-      rating: 4.8,
-      reviews: 156,
-      description: "Premium cotton t-shirt featuring Elohim the Lion"
-    },
-    {
-      id: 2,
-      name: "ELOHIM Baseball Cap",
-      price: 19.99,
-      originalPrice: 24.99,
-      image: elohimCapImage,
-      rating: 4.9,
-      reviews: 89,
-      description: "Adjustable cap with embroidered Elohim logo"
-    },
-    {
-      id: 3,
-      name: "ELOHIM Water Bottle",
-      price: 16.99,
-      originalPrice: 21.99,
-      image: elohimBottleImage,
-      rating: 4.6,
-      reviews: 94,
-      description: "Stainless steel bottle with inspirational verses"
-    }
-  ];
+interface ProductsSectionProps {
+  showViewAllLink?: boolean;
+}
 
-  const handleOrder = (productName: string, price: number) => {
-    // This would typically integrate with a payment system
-    alert(`Ordering ${productName} for $${price}. Payment integration coming soon!`);
-  };
-
+export default function ProductsSection({ showViewAllLink = false }: ProductsSectionProps) {
   return (
     <section className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -57,10 +22,13 @@ export default function ProductsSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {products.map((product) => (
-            <div key={product.id} className="bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 overflow-hidden group">
+            <div
+              key={product.id}
+              className="bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 overflow-hidden group"
+            >
               <div className="relative overflow-hidden">
-                <img 
-                  src={product.image} 
+                <img
+                  src={product.image}
                   alt={product.name}
                   className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
                 />
@@ -68,7 +36,7 @@ export default function ProductsSection() {
                   SALE
                 </div>
               </div>
-              
+
               <div className="p-6">
                 <div className="flex items-center justify-between mb-2">
                   <h3 className="text-xl font-black text-gray-900">{product.name}</h3>
@@ -77,24 +45,27 @@ export default function ProductsSection() {
                     <span className="text-sm text-gray-600">{product.rating}</span>
                   </div>
                 </div>
-                
+
                 <p className="text-gray-600 text-sm mb-4">{product.description}</p>
-                
+
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center space-x-2">
-                    <span className="text-2xl font-black text-purple-600">${product.price}</span>
-                    <span className="text-lg text-gray-400 line-through">${product.originalPrice}</span>
+                    <span className="text-2xl font-black text-purple-600">
+                      ${product.price}
+                    </span>
+                    <span className="text-lg text-gray-400 line-through">
+                      ${product.originalPrice}
+                    </span>
                   </div>
                   <span className="text-sm text-gray-500">({product.reviews} reviews)</span>
                 </div>
-                
-                <Button 
-                  onClick={() => handleOrder(product.name, product.price)}
-                  className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-bold py-3 rounded-xl transition-all duration-300 hover:scale-105"
-                >
-                  <ShoppingCart className="w-5 h-5 mr-2" />
-                  Place Order
-                </Button>
+
+                <Link href={`/products/checkout?id=${product.id}`}>
+                  <Button className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-bold py-3 rounded-xl transition-all duration-300 hover:scale-105">
+                    <ShoppingCart className="w-5 h-5 mr-2" />
+                    Place Order
+                  </Button>
+                </Link>
               </div>
             </div>
           ))}
@@ -106,11 +77,13 @@ export default function ProductsSection() {
             <p className="text-lg opacity-90 mb-6">
               Join thousands of believers worldwide spreading the message of faith through ELOHIM merchandise.
             </p>
-            <Button 
-              className="bg-white text-purple-600 hover:bg-gray-100 font-bold px-8 py-3 rounded-xl transition-all duration-300 hover:scale-105"
-            >
-              View All Products
-            </Button>
+            {showViewAllLink && (
+              <Link href="/products">
+                <Button className="bg-white text-purple-600 hover:bg-gray-100 font-bold px-8 py-3 rounded-xl transition-all duration-300 hover:scale-105">
+                  View All Products
+                </Button>
+              </Link>
+            )}
           </div>
         </div>
       </div>

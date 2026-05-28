@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Menu, X, Smartphone } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link } from "wouter";
-import ifsLogo from "@assets/lo1_1751018337327.png";
+import ifsLogo from "@assets/logo.png";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -15,7 +15,7 @@ export default function Header() {
     { name: "Features", href: "/features" },
     { name: "Products", href: "/products" },
     { name: "Blog", href: "/blog" },
-    { name: "Donate", href: "/donate" },
+    { name: "Partner with us", href: "/donate" },
   ];
 
   return (
@@ -25,13 +25,15 @@ export default function Header() {
           {/* Logo */}
           <div className="flex-shrink-0">
             <Link href="/">
-              <div className="flex items-center hover:scale-105 transition-transform duration-300 cursor-pointer">
-                <img 
-                  src={ifsLogo} 
-                  alt="Interactive Faith Solutions" 
-                  className="h-16 sm:h-18 lg:h-20 w-auto drop-shadow-sm"
-                />
-              </div>
+ <div className="flex items-center hover:scale-105 transition-transform duration-300 cursor-pointer scale-90">
+  <img 
+    src={ifsLogo} 
+    alt="Interactive Faith Solutions" 
+    className="h-16 sm:h-18 lg:h-20 w-auto drop-shadow-sm"
+  />
+</div>
+
+
             </Link>
           </div>
           

@@ -47,7 +47,7 @@ export default function Products() {
         </div>
       </section>
 
-      <ProductsSection />
+      <ProductsSection showViewAllLink={false} />
 
       <Footer />
     </div>

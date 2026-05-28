@@ -6,11 +6,12 @@ import boyWithVr from "@assets/BOY 1_1751177312599.png";
 import girlWithHeadphones from "@assets/GIRL_1751177312601.png";
 import elohimLion from "@assets/LION 1_1751181047999.png";
 
+
 export default function About() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50">
       <Header />
-      
+         
       {/* Hero Section */}
       <section className="pt-24 pb-16 px-4">
         <div className="max-w-6xl mx-auto text-center px-4">
